@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kgraphviewer package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kgraphviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-08 02:55+0000\n"
-"PO-Revision-Date: 2025-08-19 15:57+0300\n"
-"Last-Translator: Toms Trasūns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:23+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -56,17 +57,17 @@ msgstr "Aizver pašreizējo datni"
 #: kgrapheditor.cpp:234
 #, kde-format
 msgid "Create a New Vertex"
-msgstr "Izveidot jaunu punktu"
+msgstr "Izveidot jaunu virsotni"
 
 #: kgrapheditor.cpp:239
 #, kde-format
 msgid "Create a New Edge"
-msgstr "Izveidot jaunu malu"
+msgstr "Izveidot jaunu šķautni"
 
 #: kgrapheditor.cpp:494
 #, kde-format
 msgid "Save current graph"
-msgstr "Saglabāt pašreizējo grafiku"
+msgstr "Saglabāt pašreizējo shēmu"
 
 #: kgrapheditorConfigDialog.cpp:48 kgraphviewerConfigDialog.cpp:55
 #, kde-format
@@ -106,12 +107,12 @@ msgstr "KGraphEditor"
 #: kgrapheditormain.cpp:42
 #, kde-format
 msgid "A Graphviz DOT graph editor by KDE"
-msgstr "„Graphviz DOT“ grafiku redaktors no KDE"
+msgstr "KDE „Graphviz DOT“ shēmu redaktors"
 
 #: kgrapheditormain.cpp:44
 #, kde-format
 msgid "© 2005–2010 Gaël de Chalendar"
-msgstr "© 2005—2010 Gaël de Chalendar"
+msgstr "© 2005–2010 Gaël de Chalendar"
 
 #: kgrapheditormain.cpp:57 main.cpp:59
 #, kde-format
@@ -126,7 +127,7 @@ msgstr "[url]"
 #: kgrapheditormain.cpp:82 main.cpp:84
 #, kde-format
 msgid "Opening in new window confirmation"
-msgstr "Atver jaunu loga apstiprinājumu"
+msgstr "Apstiprinājums atvēršanai jaunā logā"
 
 #: kgrapheditormain.cpp:82
 #, kde-format
@@ -152,7 +153,7 @@ msgid ""
 "To choose whether to parse using an external command (usually dot) or the "
 "graphviz library"
 msgstr ""
-"Lai izvēlētos, vai parsēt ar ārēju komandu (paraksti „dot“) vai „graphviz“ "
+"Lai izvēlētos, vai parsēt ar ārēju komandu (parasti „dot“) vai „graphviz“ "
 "bibliotēku"
 
 #. i18n: ectx: label, entry (openInExistingWindowMode), group (Notification Messages)
@@ -180,7 +181,8 @@ msgstr ""
 #: part/kgraphviewer_partsettings.kcfg:9
 #, kde-format
 msgid "If true, the bird's eye view will be shown if needed."
-msgstr "Ja patiess, nepieciešamības gadījumā parādīs putna aci."
+msgstr ""
+"Ja patiess, nepieciešamības gadījumā tiks parādīts putna lidojuma skats."
 
 #. i18n: ectx: label, entry (PreviouslyOpenedFiles), group (Notification Messages)
 #: kgrapheditorsettings.kcfg:29 kgraphviewersettings.kcfg:29
@@ -226,13 +228,14 @@ msgstr "Nepārlādēt"
 #: kgraphviewer.cpp:196
 #, kde-format
 msgid "Opens a new empty KGraphViewer window."
-msgstr "Atver jaunu tukšu „KGrapphViewer“ logu."
+msgstr "Atver jaunu tukšu „KGraphViewer“ logu."
 
 #: kgraphviewer.cpp:199
 #, kde-format
 msgid "Shows the file open dialog to choose a Graphviz DOT file to open."
 msgstr ""
-"Rādīt datnes atvēršanas logu, lai izvēlētos atveramo „Graphviz“ DOT datni."
+"Parāda datnes atvēršanas dialoglodziņu, lai izvēlētos atveramo „Graphviz“ "
+"DOT datni."
 
 #: kgraphviewer.cpp:202
 #, kde-format
@@ -254,7 +257,7 @@ msgstr "Parāda vai slēpj statusa joslu."
 #: kgraphviewer.cpp:218
 #, kde-format
 msgid "Toolbar configuration."
-msgstr "Rīkjoslas konfigurācija"
+msgstr "Rīkjoslas konfigurācija."
 
 #: kgraphviewer.cpp:221
 #, kde-format
@@ -270,7 +273,7 @@ msgstr "Izskats"
 #: kgraphviewersettings.kcfg:34
 #, kde-format
 msgid "Background color of the graph view."
-msgstr "Grafika loga fona krāsa."
+msgstr "Shēmas skata fona krāsa."
 
 #: main.cpp:39
 #, kde-format
@@ -280,12 +283,12 @@ msgstr "KGraphViewer"
 #: main.cpp:41
 #, kde-format
 msgid "A Graphviz DOT graph viewer"
-msgstr "„Graphviz“ DOT grafiku skatītājs"
+msgstr "„Graphviz“ DOT shēmu skatītājs"
 
 #: main.cpp:43
 #, kde-format
 msgid "(C) 2005-2010 Gaël de Chalendar"
-msgstr "(C) 2005—2010 Gaël de Chalendar"
+msgstr "(C) 2005–2010 Gaël de Chalendar"
 
 #: main.cpp:46
 #, kde-format
@@ -347,13 +350,13 @@ msgid ""
 "%1 -> %2\n"
 "label='%3'"
 msgstr ""
-"%1 —> %2\n"
+"%1 -> %2\n"
 "etiķete=„%3“"
 
 #: part/canvasedge.cpp:74
 #, kde-format
 msgid "Remove selected edge(s)"
-msgstr "Noņemt atlasīto malu(-as)"
+msgstr "Noņemt atlasīto šķautni(-es)"
 
 #: part/canvaselement.cpp:87
 #, kde-format
@@ -378,7 +381,7 @@ msgstr "Izkārtojuma apstrāde neizdevās"
 #: part/dotgraph.cpp:260
 #, kde-format
 msgid "Unable to start %1."
-msgstr "Neizdodas palaist „%1“"
+msgstr "Neizdodas palaist „%1“."
 
 #: part/dotgraph.cpp:263
 #, kde-format
@@ -431,7 +434,7 @@ msgstr "Neato"
 #: part/dotgraphview.cpp:416
 #, kde-format
 msgid "Layout the graph using the neato program."
-msgstr "Izkārtot shēmu, izmantot „neato“ programmu."
+msgstr "Izkārtot shēmu, izmantojot „neato“ programmu."
 
 #: part/dotgraphview.cpp:420
 #, kde-format
@@ -480,7 +483,7 @@ msgid ""
 "Gname=MyGraphName -Txdot </tt>"
 msgstr ""
 "Izvēlieties „Graphviz“ izkārtojuma algoritmu vai ierakstiet savu komandu, "
-"kas standarta izvadē ģenerēs grafiku „xdot“ formātā. Piemēram, lai „dot“ "
+"kas standarta izvadē ģenerēs shēmu „xdot“ formātā. Piemēram, lai „dot“ "
 "komandai manuāli norādītu <tt>G</tt> opciju, ierakstiet: <tt>dot -"
 "Gname=MansGrafiks -Txdot </tt>"
 
@@ -513,7 +516,7 @@ msgstr "Kā attēlu…"
 #: part/dotgraphview.cpp:460
 #, kde-format
 msgid "Export the graph to an image file."
-msgstr "Eksportēt shēmas attēlu datnē."
+msgstr "Eksportēt shēmu attēla datnē."
 
 #: part/dotgraphview.cpp:470
 #, no-c-format, kde-format
@@ -602,7 +605,7 @@ msgstr "Automātisks"
 msgid ""
 "Let KGraphViewer automatically choose the position of the Bird's-eye View."
 msgstr ""
-"Ļaut „KGraphViewer“ automātiski izvēlēties putna lidojuma skata atrašanās "
+"Atļaut „KGraphViewer“ automātiski izvēlēties putna lidojuma skata atrašanās "
 "vietu."
 
 #: part/dotgraphview.cpp:557
@@ -623,8 +626,8 @@ msgid ""
 "Specify yourself the layout command to use. Given a dot file, it should "
 "produce an xdot file on its standard output."
 msgstr ""
-"Norādiet izmantojamo izkārtojuma komandu. „dot“ datnes gadījumā tai jābūt "
-"„xdot“ datnes rezultātam standarta izvadē."
+"Norādiet izmantojamo izkārtojuma komandu. Saņemot „dot“ datni, tai standarta "
+"izvadē jāizveido „xdot“ datne."
 
 #: part/dotgraphview.cpp:564
 #, kde-format
@@ -675,14 +678,14 @@ msgid ""
 "printing options.</li></ul>"
 msgstr ""
 "<h1>„Graphviz“ DOT formāta shēmu vizualizācija</h1><p>Ja shēma ir lielāka "
-"par logdaļas zonu, kādā no tās malām būs redzams pārskata bīdnis. Konteksta "
+"par logrīka zonu, kādā no tās malām būs redzams pārskata bīdnis. Konteksta "
 "izvēlnē izvēlieties vēlamo šī pārskata novietojumu — automātisku vai arī "
 "jūsu norādītu.</p><h2>Kā ar to strādāt?</h2><ul><li>Lai shēmu pārvietotu, "
 "varat:  <ul>    <li>uz tās klikšķināt un vilkt</li>    <li>izmantot "
-"elevatorus</li>    <li>spiest bultiņu taustiņus</li>    <li>klikšķināt kaut "
+"ritjoslas</li>    <li>spiest bultiņu taustiņus</li>    <li>klikšķināt kaut "
 "kur bīdītāja skatā</li>    <li>izmantot peles rullīti (augšup un lejup bez "
 "modifikatora taustiņa, pa kreisi un pa labi ar nospiestu <Alt> taustiņu)</"
-"li>    <li>vai klikšķiniet un velciet bīdņa skatā</li>  </ul></li><li>Lai "
+"li>    <li>vai klikšķināt un vilkt bīdņa skatā</li>  </ul></li><li>Lai "
 "mainītu tālumu, varat vai nu izmantot tuvinājuma un tālinājuma pogas "
 "rīkjoslā, vai arī turēt nospiestu <Shift> taustiņu, vienlaikus ritinot peles "
 "rullīti.</li><li>Atklājiet arī citas iespējas, atverot konteksta izvēlni "
@@ -709,7 +712,7 @@ msgstr "kļūda, parsējot datni „%1“"
 #: part/dotgraphview.cpp:1646
 #, kde-format
 msgid "Reload Confirmation"
-msgstr "Pārlādēt apstiprinājumu"
+msgstr "Pārlādes apstiprinājums"
 
 #: part/dotgraphview.cpp:1646
 #, kde-format
@@ -759,7 +762,7 @@ msgstr "Lapas iestatījumi…"
 #: part/kgraphviewer_part.cpp:93
 #, kde-format
 msgid "Opens the Page Setup dialog to allow graph printing to be setup"
-msgstr "Atver lapas iestatījumu logu, lai shēmu sagatavotu drukāšanai"
+msgstr "Atver lapas iestatījumu dialoglodziņu, lai sagatavotu shēmu drukāšanai"
 
 #: part/kgraphviewer_part.cpp:96
 #, kde-format
@@ -808,7 +811,7 @@ msgstr "Lapas priekšskatījums"
 #: part/KgvPageLayoutDia.cpp:268
 #, kde-format
 msgid "Page Size & Margins"
-msgstr "Lapas izmērs un apmales"
+msgstr "Lapas izmērs un malas"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox1)
 #: part/KgvPageLayoutHeaderBase.ui:17
@@ -820,7 +823,7 @@ msgstr "Galvene"
 #: part/KgvPageLayoutHeaderBase.ui:23
 #, kde-format
 msgid "Different header for the first page"
-msgstr "Atšķirīga galvena pirmajai lapai"
+msgstr "Atšķirīga galvene pirmajai lapai"
 
 #. i18n: ectx: property (text), widget (QCheckBox, rhEvenOdd)
 #: part/KgvPageLayoutHeaderBase.ui:30
@@ -832,7 +835,7 @@ msgstr "Atšķirīga galvene pāra un nepāra lapām"
 #: part/KgvPageLayoutHeaderBase.ui:55
 #, kde-format
 msgid "Spacing between header and body:"
-msgstr "Attālums starp galveni un pamata daļu"
+msgstr "Attālums starp galveni un pamata daļu:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox2)
 #: part/KgvPageLayoutHeaderBase.ui:77
@@ -878,7 +881,7 @@ msgstr "Vienība:"
 #: part/KgvPageLayoutSize.cpp:72
 #, kde-format
 msgid "All values are given in %1."
-msgstr "Visu vienību mērvienība ir %1."
+msgstr "Visas vērtības ir norādītas %1."
 
 #: part/KgvPageLayoutSize.cpp:77
 #, kde-format
@@ -918,7 +921,7 @@ msgstr "Ai&navas"
 #: part/KgvPageLayoutSize.cpp:148
 #, kde-format
 msgid "Margins"
-msgstr "Apmales"
+msgstr "Malas"
 
 #: part/KgvPageLayoutSize.cpp:371 part/KgvPageLayoutSize.cpp:375
 #, kde-format
@@ -928,12 +931,12 @@ msgstr "Lapas izkārtojuma problēma"
 #: part/KgvPageLayoutSize.cpp:371
 #, kde-format
 msgid "The page width is smaller than the left and right margins."
-msgstr "Lapas platums ir mazāks par kreiso un labo apmali."
+msgstr "Lapas platums ir mazāks par kreiso un labo malu."
 
 #: part/KgvPageLayoutSize.cpp:375
 #, kde-format
 msgid "The page height is smaller than the top and bottom margins."
-msgstr "Lapas augstums ir mazāks par augšējo un apakšējo apmali."
+msgstr "Lapas augstums ir mazāks par augšējo un apakšējo malu."
 
 #: part/KgvUnit.cpp:52
 #, kde-format
@@ -963,7 +966,7 @@ msgstr "Pika (pi)"
 #: part/KgvUnit.cpp:62
 #, kde-format
 msgid "Didot (dd)"
-msgstr "Dido (dd)"
+msgstr "Didot (dd)"
 
 #: part/KgvUnit.cpp:64
 #, kde-format
@@ -994,10 +997,9 @@ msgid ""
 "p><p>Clicking and dragging within the red square will cause the view to "
 "follow the movement.</p>"
 msgstr ""
-"<h1>Pilnas shēmas skats</h1><p>Atsevišķa peles rādītāja noklikšķināšana kaut "
-"kur bez sarkanā kvadrāta skata centru pārvietos uz vietu, kurā "
-"noklikšķinājāt.</p><p>Sarkanā kvadrāta klikšķināšana un vilkšana skatu "
-"pārvietos līdz ar vilkšanu.</p>"
+"<h1>Pilnas shēmas skats</h1><p>Ja noklikšķināsiet kaut kur ārpus sarkanā "
+"kvadrāta, skata centrs tiks pārvietots uz noklikšķināto vietu.</p><p>Ja "
+"noklikšķināsiet sarkanajā kvadrātā un vilksiet, skats sekos kustībai.</p>"
 
 #: part/simpleprintingcommand.cpp:78
 #, kde-format
@@ -1029,7 +1031,7 @@ msgstr "Fonts…"
 #: part/simpleprintingpagesetup.cpp:89
 #, kde-format
 msgid "Changes font for title text."
-msgstr "Fonta izmaiņas virsraksta tekstam."
+msgstr "Maina virsraksta teksta fontu."
 
 #: part/simpleprintingpagesetup.cpp:95
 #, kde-format
@@ -1039,7 +1041,7 @@ msgstr "<qt><h2>Lapas iestatīšana shēmas „%1“ drukāšanai</h2></qt>"
 #: part/simpleprintingpagesetup.cpp:100
 #, kde-format
 msgid "Saves settings for this setup as default."
-msgstr "Saglabā šos iestatījumus kā noklusējumu"
+msgstr "Saglabā šos iestatījumus kā noklusējumu."
 
 #: part/simpleprintingpagesetup.cpp:103
 #, kde-format
@@ -1049,22 +1051,22 @@ msgstr "Galvenei pievieno datumu un laiku."
 #: part/simpleprintingpagesetup.cpp:104
 #, kde-format
 msgid "Adds page numbers to the footer."
-msgstr "Kājenei pievieno lapu numurāciju"
+msgstr "Kājenei pievieno lapu numerāciju."
 
 #: part/simpleprintingpagesetup.cpp:105
 #, kde-format
 msgid "Adds table borders."
-msgstr "Pievienot tabulas apmales."
+msgstr "Pievieno tabulas apmales."
 
 #: part/simpleprintingpagesetup.cpp:113
 #, kde-format
 msgid "Change Page Size and Margins…"
-msgstr "Mainīt lapas izmēru un apmales…"
+msgstr "Mainīt lapas izmēru un malas…"
 
 #: part/simpleprintingpagesetup.cpp:114
 #, kde-format
 msgid "Changes page size and margins."
-msgstr "Maina lapas izmēru un apmales."
+msgstr "Maina lapas izmēru un malas."
 
 #: part/simpleprintingpagesetup.cpp:164
 #, kde-format
@@ -1084,7 +1086,7 @@ msgstr "Ainava"
 #: part/simpleprintingpagesetup.cpp:180
 #, kde-format
 msgid "margins:"
-msgstr "apmales:"
+msgstr "malas:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel2)
 #: part/simpleprintingpagesetupbase.ui:64
@@ -1096,13 +1098,13 @@ msgstr "&Lapas fonts:"
 #: part/simpleprintingpagesetupbase.ui:93
 #, kde-format
 msgid "Page Size && Margins"
-msgstr "Lapas izmērs un apmales"
+msgstr "Lapas izmērs un malas"
 
 #. i18n: ectx: property (text), widget (QCheckBox, addTableBordersCheckbox)
 #: part/simpleprintingpagesetupbase.ui:118
 #, kde-format
 msgid "Add &borders"
-msgstr "Pievienot ap&mali"
+msgstr "Pievienot ap&males"
 
 #. i18n: ectx: property (text), widget (QCheckBox, addDateTimeCheckbox)
 #: part/simpleprintingpagesetupbase.ui:125
@@ -1197,13 +1199,13 @@ msgstr "Noklusējuma fona krāsa:"
 #: preferencesAppearance.ui:51
 #, kde-format
 msgid "Note: this will be overridden if the graph has its own background color"
-msgstr "Piezīme: šī opcija nebūs spēkā, ja grafikam būs sava fona krāsa"
+msgstr "Piezīme: šī opcija nebūs spēkā, ja shēmai būs sava fona krāsa"
 
 #. i18n: ectx: property (title), widget (QGroupBox, openInExistingWindowMode)
 #: preferencesOpenInExistingWindow.ui:17
 #, kde-format
 msgid "Open in existing window"
-msgstr "Atvērt jau pastāvošajā lokā"
+msgstr "Atvērt jau esošajā logā"
 
 #. i18n: ectx: property (text), widget (QRadioButton, yes)
 #: preferencesOpenInExistingWindow.ui:23 preferencesReload.ui:26
