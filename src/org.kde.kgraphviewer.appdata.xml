@@ -106,7 +106,7 @@
     <p xml:lang="it">KGraphViewer è un visore di file di grafi DOT, progettato per sostituire i più datati altri strumenti per Graphviz. I grafi sono spesso usati in ambito scientifico, soprattutto in informatica.</p>
     <p xml:lang="ka">KGraphViewer წარმოადგენს Graphviz DOT გრაფიკის ფაილის დამთვალიერებელს, რომელიც სხვა, ჩამორჩენილი Graphviz-ის პროგრამების ჩასანაცვლებლადაა განკუთვნილი. გრაფიკები, ჩვეულებრივ, სამეცნიერო წრეებში, უფრო ზუსტად კი კომპიუტერულ მეცნიერებებში გამოიყენება.</p>
     <p xml:lang="ko">KGraphViewer는 Graphviz DOT 그래프 파일 뷰어로, 오래된 GraphViz 도구 대신 사용할 수 있는 것을 목표로 합니다. 그래프는 전산학을 비롯한 여러 과학 분야에서 사용됩니다.</p>
-    <p xml:lang="lv">„KGraphViewer“ ir „Graphviz“ DOT shēmu datņu skatītājs, kas izstrādāts ar nolūku aizvietot citus novecojušus „Graphviz“ rīkus. Šīs shēmas bieži izmanto zinātnē — jo īpaši informātikā.</p>
+    <p xml:lang="lv">„KGraphViewer“ ir „Graphviz“ DOT shēmu datņu skatītājs, kas izstrādāts ar nolūku aizstāt citus novecojušus „Graphviz“ rīkus. Šīs shēmas bieži izmanto zinātnē — jo īpaši informātikā.</p>
     <p xml:lang="nl">KGraphViewer is een viewer voor DOT-grafiekbestanden van Graphviz, bedoelt om de andere verouderde hulpmiddelen voor GraphViz te vervangen. Grafieken worden algemeen gebruikt in het wetenschappelijke domein en speciaal in de computerwetenschap.</p>
     <p xml:lang="pl">KGraphViewer jest przeglądarką plików Graphviz DOT graph, opracowaną w celu zastąpienia innych przestarzałych narzędzi Graphviz. Grafy są powszechnie używane w obszarach nauki, a w szczególności w obszarze nauki związanej z komputerami.</p>
     <p xml:lang="pt">O KGraphViewer é um visualizador de ficheiros de grafos DOT do Graphviz, destinado a substituir as outras ferramentas desactualizadas do GraphViz. Os grafos são usados normalmente nos domínios científicos e, em particular, na informática.</p>
@@ -525,7 +525,7 @@
       <li xml:lang="it">Possibilità di usare un qualsiasi algoritmo di disposizione che produca il formato xdot</li>
       <li xml:lang="ka">შემთხვევითი განლაგების ალგორითმის გამოყენების შესაძლებლობა, თუ ის xdot ფორმატს გამოსცემს</li>
       <li xml:lang="ko">xdot 형식으로 변환한 이후 임의의 레이아웃 알고리즘 선택 가능</li>
-      <li xml:lang="lv">Iespēja izmantot izvēles izkārtojuma algoritmu tiklīdz tas izveido „xdot“ formātu</li>
+      <li xml:lang="lv">Iespēja izmantot jebkuru izkārtojuma algoritmu, ja vien tas izveido „xdot“ formātu</li>
       <li xml:lang="nl">Mogelijkheid om een willekeurig algoritme voor de opmaak te gebruiken wanneer het xdot-formaat produceert</li>
       <li xml:lang="pl">Możliwość użycia dowolnego algorytmu układu już od chwili utworzenia formatu xdot</li>
       <li xml:lang="pt">Possibilidade de utilização de um algoritmo de disposição arbitrário, desde que produza o formato 'xdot'</li>
