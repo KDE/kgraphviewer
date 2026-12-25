@@ -1,0 +1,1268 @@
+# translation of kgraphviewer.po to Serbian
+# Slobodan Simic <slsimic@gmail.com>, 2009.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: kgraphviewer\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:55+0000\n"
+"PO-Revision-Date: 2026-12-24 22:05+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
+"Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
+"Language: sr@ijekavianlatin\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: KBabel 1.11.4\n"
+"X-Accelerator-Marker: &\n"
+"X-Text-Markup: kde4\n"
+"X-Environment: kde\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Slobodan Simić,Nemanja Hiršl"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "slsimic@gmail.com,nemhirsl@gmail.com"
+
+#: kgrapheditor.cpp:126 kgraphviewer.cpp:107
+#, kde-format
+msgid "Session Restore"
+msgstr "Obnavljanje sesije"
+
+#: kgrapheditor.cpp:126
+#, kde-format
+msgid "Do you want to reload files from previous session?"
+msgstr "Želite li da ponovo učitate fajlove iz prethodne sesije?"
+
+#: kgrapheditor.cpp:142
+#, kde-format
+msgid "Unable to start"
+msgstr "Ne mogu da pokrenem"
+
+#: kgrapheditor.cpp:142 kgraphviewer.cpp:129
+#, kde-format
+msgid "Could not find the KGraphViewer part."
+msgstr "Ne mogu da nađem K‑dio programa KGraphViewer."
+
+#: kgrapheditor.cpp:223 kgraphviewer.cpp:208
+#, kde-format
+msgid "Closes the current file"
+msgstr "Zatvara trenutni fajl"
+
+#: kgrapheditor.cpp:234
+#, kde-format
+msgid "Create a New Vertex"
+msgstr "Napravi novo teme"
+
+#: kgrapheditor.cpp:239
+#, kde-format
+msgid "Create a New Edge"
+msgstr "Napravi novu ivicu"
+
+#: kgrapheditor.cpp:494
+#, kde-format
+msgid "Save current graph"
+msgstr "Upisivanje trenutnog grafika"
+
+#: kgrapheditorConfigDialog.cpp:48 kgraphviewerConfigDialog.cpp:55
+#, kde-format
+msgid "Parsing"
+msgstr "Raščlanjivanje"
+
+#: kgrapheditorConfigDialog.cpp:49 kgraphviewerConfigDialog.cpp:56
+#, kde-format
+msgid "Reloading"
+msgstr "Ponovno učitavanje"
+
+#: kgrapheditorConfigDialog.cpp:50 kgraphviewerConfigDialog.cpp:57
+#, kde-format
+msgid "Opening"
+msgstr "Otvaranje"
+
+#: kgrapheditorConfigDialog.cpp:51 kgraphviewerConfigDialog.cpp:58
+#, kde-format
+msgid "Session Management"
+msgstr "Upravljanje sesijama"
+
+#: KGraphEditorElementTreeWidget.cpp:50 KGraphEditorNodesTreeWidget.cpp:54
+#, kde-format
+msgid "Add a new attribute"
+msgstr "Dodaj novi atribut"
+
+#: KGraphEditorElementTreeWidget.cpp:56 KGraphEditorNodesTreeWidget.cpp:60
+#, kde-format
+msgid "Remove this attribute"
+msgstr "Ukloni ovaj atribut"
+
+#: kgrapheditormain.cpp:40
+#, kde-format
+msgid "KGraphEditor"
+msgstr "KGraphEditor"
+
+#: kgrapheditormain.cpp:42
+#, kde-format
+msgid "A Graphviz DOT graph editor by KDE"
+msgstr "KDE‑ov uređivač DOT grafika programa Graphviz"
+
+#: kgrapheditormain.cpp:44
+#, kde-format
+msgid "© 2005–2010 Gaël de Chalendar"
+msgstr "© 2005–2010, Gael de Šalendar"
+
+#: kgrapheditormain.cpp:57 main.cpp:59
+#, kde-format
+msgid "Path or URL to scan"
+msgstr "Putanja ili URL za skeniranje"
+
+#: kgrapheditormain.cpp:57 main.cpp:59
+#, kde-format
+msgid "[url]"
+msgstr "[URL]"
+
+#: kgrapheditormain.cpp:82 main.cpp:84
+#, kde-format
+msgid "Opening in new window confirmation"
+msgstr "Potvrda otvaranja u novom prozoru"
+
+#: kgrapheditormain.cpp:82
+#, kde-format
+msgid ""
+"A KGraphEditor window is already open, do you want to open the file in it?"
+msgstr ""
+"Prozor programa KGraphEditor je već otvoren. Želite li da otvorite fajl u "
+"njemu?"
+
+#: KGraphEditorNodesTreeWidget.cpp:65
+#, kde-format
+msgid "Remove this node"
+msgstr "Ukloni ovaj čvor"
+
+#. i18n: ectx: label, entry (reloadOnChangeMode), group (Notification Messages)
+#: kgrapheditorsettings.kcfg:9 kgraphviewersettings.kcfg:9
+#, kde-format
+msgid "The answer to the question 'File modified, do you want to reload it'"
+msgstr "Odgovor na pitanje „Fajl je izmijenjen, želite li ponovno učitavanje“"
+
+#. i18n: ectx: label, entry (parsingMode), group (Notification Messages)
+#: kgrapheditorsettings.kcfg:13 kgraphviewersettings.kcfg:13
+#, kde-format
+msgid ""
+"To choose whether to parse using an external command (usually dot) or the "
+"graphviz library"
+msgstr ""
+"Da li se raščlanjuje spoljašnjom naredbom (obično dot) ili bibliotekom "
+"Graphviz"
+
+#. i18n: ectx: label, entry (openInExistingWindowMode), group (Notification Messages)
+#: kgrapheditorsettings.kcfg:17 kgraphviewersettings.kcfg:17
+#, kde-format
+msgid ""
+"The answer to the question 'If another window already exist when launching "
+"kgraphviewer, should we open in it, open a new window or ask?'"
+msgstr ""
+"Odgovor na pitanje „Ako pri pokretanju programa KGraphViewer već postoji "
+"drugi prozor, treba li otvoriti u njemu, otvoriti novi prozor ili pitati?“"
+
+#. i18n: ectx: label, entry (reopenPreviouslyOpenedFilesMode), group (Notification Messages)
+#: kgrapheditorsettings.kcfg:21 kgraphviewersettings.kcfg:21
+#, kde-format
+msgid ""
+"The answer to the question 'Should the files that were opened in previous "
+"sessions be reopened at startup?'"
+msgstr ""
+"Odgovor na pitanje „Treba li pri pokretanju ponovo otvoriti fajlove koji su "
+"bili otvoreni u prethodnim sesijama?“"
+
+#. i18n: ectx: label, entry (birdsEyeViewEnabled), group (Notification Messages)
+#: kgrapheditorsettings.kcfg:25 kgraphviewersettings.kcfg:25
+#: part/kgraphviewer_partsettings.kcfg:9
+#, kde-format
+msgid "If true, the bird's eye view will be shown if needed."
+msgstr ""
+"Ako je potvrđeno, pogled ptičije perspektive biće prikazan ako je potrebno."
+
+#. i18n: ectx: label, entry (PreviouslyOpenedFiles), group (Notification Messages)
+#: kgrapheditorsettings.kcfg:29 kgraphviewersettings.kcfg:29
+#, kde-format
+msgid "The list of files that were opened in past instances of kgraphviewer"
+msgstr "Spisak fajlova koji su ranije bili otvarani programom KGraphViewer"
+
+#. i18n: ectx: ToolBar (viewToolBar)
+#: kgrapheditorui.rc:22 kgraphviewerui.rc:16
+#, kde-format
+msgid "View Toolbar"
+msgstr "Traka prikaza"
+
+#. i18n: ectx: ToolBar (helpToolBar)
+#: kgrapheditorui.rc:25 kgraphviewerui.rc:19
+#, kde-format
+msgid "Help Toolbar"
+msgstr "Traka pomoći"
+
+#. i18n: ectx: ToolBar (editToolBar)
+#: kgrapheditorui.rc:30
+#, kde-format
+msgid "Edit Toolbar"
+msgstr "Traka uređivanja"
+
+#: kgraphviewer.cpp:106
+#, kde-format
+msgid "Do you want to reload files from the previous session?"
+msgstr "Želite li da ponovo učitate fajlove iz prethodne sesije?"
+
+#: kgraphviewer.cpp:108
+#, kde-format
+msgctxt "@action:button"
+msgid "Reload"
+msgstr "Učitaj ponovo"
+
+#: kgraphviewer.cpp:109
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not Reload"
+msgstr "Ne učitavaj ponovo"
+
+#: kgraphviewer.cpp:196
+#, kde-format
+msgid "Opens a new empty KGraphViewer window."
+msgstr "Otvara novi prazan prozor programa KGraphViewer."
+
+#: kgraphviewer.cpp:199
+#, kde-format
+msgid "Shows the file open dialog to choose a Graphviz DOT file to open."
+msgstr ""
+"Prikazuje dijalog otvaranja fajla, za izbor DOT fajla programa Graphviz."
+
+#: kgraphviewer.cpp:202
+#, kde-format
+msgid ""
+"This lists files which you have opened recently, and allows you to easily "
+"open them again."
+msgstr ""
+"Ovo je lista dokumenata koji su bili otvoreni u skorije vrijeme, i ona vam "
+"omogućava da ih lako otvorite ponovo."
+
+#: kgraphviewer.cpp:212
+#, kde-format
+msgid "Quits KGraphViewer."
+msgstr "Napušta KGraphViewer."
+
+#: kgraphviewer.cpp:215
+#, kde-format
+msgid "Shows or hides the status bar."
+msgstr "Prikazuje ili sakriva traku stanja."
+
+#: kgraphviewer.cpp:218
+#, kde-format
+msgid "Toolbar configuration."
+msgstr "Podešavanje traka alatki."
+
+#: kgraphviewer.cpp:221
+#, kde-format
+msgid "Main KGraphViewer configuration options."
+msgstr "Glavne opcije postave programa KGraphViewer."
+
+#: kgraphviewerConfigDialog.cpp:54
+#, kde-format
+msgid "Appearance"
+msgstr "Izgled"
+
+#. i18n: ectx: label, entry (backgroundColor), group (Appearance)
+#: kgraphviewersettings.kcfg:34
+#, kde-format
+msgid "Background color of the graph view."
+msgstr "Boja pozadine prikaza grafika."
+
+#: main.cpp:39
+#, kde-format
+msgid "KGraphViewer"
+msgstr "KGraphViewer"
+
+#: main.cpp:41
+#, kde-format
+msgid "A Graphviz DOT graph viewer"
+msgstr "Prikazivač DOT grafika programa Graphviz"
+
+#: main.cpp:43
+#, kde-format
+msgid "(C) 2005-2010 Gaël de Chalendar"
+msgstr "© 2005–2010, Gael de Šalendar"
+
+#: main.cpp:46
+#, kde-format
+msgid "Gaël de Chalendar"
+msgstr "Gael de Šalendar"
+
+#: main.cpp:46
+#, kde-format
+msgid "Original Author and current maintainer"
+msgstr "Prvobitni autor i trenutni održavalac"
+
+#: main.cpp:47
+#, kde-format
+msgid "Reimar Döffinger"
+msgstr "Reimar Döffinger"
+
+#: main.cpp:47 main.cpp:48 main.cpp:49 main.cpp:50
+#, kde-format
+msgid "Contributor"
+msgstr "Doprinosilac"
+
+#: main.cpp:48
+#, kde-format
+msgid "Matthias Peinhardt"
+msgstr "Matthias Peinhardt"
+
+#: main.cpp:49
+#, kde-format
+msgid "Sandro Andrade"
+msgstr "Sandro Santos Andrade"
+
+#: main.cpp:50
+#, kde-format
+msgid "Milian Wolff"
+msgstr "Milijan Volf"
+
+#: main.cpp:51
+#, kde-format
+msgid "Martin Sandsmark"
+msgstr "Martin Sandsmark"
+
+#: main.cpp:51
+#, kde-format
+msgid "Port to KF5"
+msgstr "Prenos na KF5"
+
+#: main.cpp:84
+#, kde-format
+msgid ""
+"A KGraphViewer window is already open, where do you want to open this file "
+"in the existing window?"
+msgstr ""
+"Prozor programa KGraphViewer je već otvoren. Želite li da otvorite ovaj fajl "
+"u postojećem prozoru?"
+
+#: part/canvasedge.cpp:70
+#, kde-format
+msgid ""
+"%1 -> %2\n"
+"label='%3'"
+msgstr ""
+"%1 -> %2\n"
+"etiketa=„%3“"
+
+#: part/canvasedge.cpp:74
+#, kde-format
+msgid "Remove selected edge(s)"
+msgstr "Ukloni izabrane ivice"
+
+#: part/canvaselement.cpp:87
+#, kde-format
+msgid "Remove selected element(s)"
+msgstr "Ukloni izabrane elemente"
+
+#: part/canvasnode.cpp:51
+#, kde-format
+msgid ""
+"id='%1'\n"
+"label='%2'"
+msgstr ""
+"ID=„%1“\n"
+"etiketa=„%2“"
+
+#: part/dotgraph.cpp:260 part/dotgraph.cpp:263 part/dotgraph.cpp:266
+#: part/dotgraph.cpp:269 part/dotgraph.cpp:272 part/dotgraph.cpp:275
+#, kde-format
+msgid "Layout process failed"
+msgstr "Raspoređivanje nije uspjelo"
+
+#: part/dotgraph.cpp:260
+#, kde-format
+msgid "Unable to start %1."
+msgstr "Ne mogu da pokrenem „%1“."
+
+#: part/dotgraph.cpp:263
+#, kde-format
+msgid "%1 crashed."
+msgstr "Proces „%1“ se srušio."
+
+#: part/dotgraph.cpp:266
+#, kde-format
+msgid "%1 timed out."
+msgstr "Isteklo je vrijeme za proces „%1“."
+
+#: part/dotgraph.cpp:269
+#, kde-format
+msgid "Was not able to write data to the %1 process."
+msgstr "Ne mogu da upišem podatke u proces „%1“."
+
+#: part/dotgraph.cpp:272
+#, kde-format
+msgid "Was not able to read data from the %1 process."
+msgstr "Ne mogu da pročitam podatke iz procesa „%1“."
+
+#: part/dotgraph.cpp:275
+#, kde-format
+msgid "Unknown error running %1."
+msgstr "Nepoznata greška pri izvršavanju „%1“."
+
+#: part/dotgraphview.cpp:407
+#, kde-format
+msgctxt "@title:menu"
+msgid "Layout Algorithm"
+msgstr "Algoritam rasporeda"
+
+#: part/dotgraphview.cpp:410
+#, kde-format
+msgctxt "@item:inmenu algorithm program"
+msgid "Dot"
+msgstr "Dot"
+
+#: part/dotgraphview.cpp:411
+#, kde-format
+msgid "Layout the graph using the dot program."
+msgstr "Rasporedi grafik programom dot."
+
+#: part/dotgraphview.cpp:415
+#, kde-format
+msgctxt "@item:inmenu algorithm program"
+msgid "Neato"
+msgstr "Neato"
+
+#: part/dotgraphview.cpp:416
+#, kde-format
+msgid "Layout the graph using the neato program."
+msgstr "Rasporedi grafik programom neato."
+
+#: part/dotgraphview.cpp:420
+#, kde-format
+msgctxt "@item:inmenu algorithm program"
+msgid "Twopi"
+msgstr "Twopi"
+
+#: part/dotgraphview.cpp:421
+#, kde-format
+msgid "Layout the graph using the twopi program."
+msgstr "Rasporedi grafik programom twopi."
+
+#: part/dotgraphview.cpp:425
+#, kde-format
+msgctxt "@item:inmenu algorithm program"
+msgid "Fdp"
+msgstr "Fdp"
+
+#: part/dotgraphview.cpp:426
+#, kde-format
+msgid "Layout the graph using the fdp program."
+msgstr "Rasporedi grafik programom fdp."
+
+#: part/dotgraphview.cpp:430
+#, kde-format
+msgctxt "@item:inmenu algorithm program"
+msgid "Circo"
+msgstr "Circo"
+
+#: part/dotgraphview.cpp:431
+#, kde-format
+msgid "Layout the graph using the circo program."
+msgstr "Rasporedi grafik programom circo."
+
+#: part/dotgraphview.cpp:443
+#, kde-format
+msgid "Choose a Graphviz layout algorithm or edit your own one."
+msgstr "Izaberite algoritam rasporeda programa Graphviz ili uredite sopstveni."
+
+#: part/dotgraphview.cpp:445
+#, kde-format
+msgid ""
+"Choose a Graphviz layout algorithm or type in your own command that will "
+"generate a graph in the xdot format on its standard output. For example, to "
+"manually specify the <tt>G</tt> option to the dot command, type in: <tt>dot -"
+"Gname=MyGraphName -Txdot </tt>"
+msgstr ""
+"Izaberite algoritam rasporeda programa Graphviz ili upišite sopstvenu "
+"naredbu koja će na standardnom izlazu dati grafik u formatu xdot. Na "
+"primjer, da ručno zadate opciju <tt>G</tt> naredbi dot, upišite: <tt>dot -"
+"Gname=MyGraphName -Txdot </tt>"
+
+#: part/dotgraphview.cpp:453
+#, kde-format
+msgctxt "@title:menu"
+msgid "Export Graph"
+msgstr "Izvezi grafik"
+
+#: part/dotgraphview.cpp:454
+#, kde-format
+msgid "Allows the graph to be exported in another format."
+msgstr "Omogućava izvoz grafika u drugi format."
+
+#: part/dotgraphview.cpp:456
+#, kde-format
+msgid ""
+"Use the Export Graph menu to export the graph in another format. There is "
+"currently only one export format supported: as a PNG image."
+msgstr ""
+"Pomoću menija „Izvezi grafik“ izvezite grafik u drugi format. Trenutno je "
+"podržan samo jedan format za izvoz: kao PNG slika."
+
+#: part/dotgraphview.cpp:459
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "As Image…"
+msgstr "Kao sliku…"
+
+#: part/dotgraphview.cpp:460
+#, kde-format
+msgid "Export the graph to an image file."
+msgstr "Izvezi grafik u fajl slike."
+
+#: part/dotgraphview.cpp:470
+#, no-c-format, kde-format
+msgid "Zoom in by 10% on the currently viewed graph"
+msgstr "Uveličaj trenutno prikazani grafik za 10%"
+
+#: part/dotgraphview.cpp:474
+#, no-c-format, kde-format
+msgid "Zoom out by 10% from the currently viewed graph"
+msgstr "Umanji trenutno prikazani grafik za 10%"
+
+#: part/dotgraphview.cpp:477
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable Bird's-Eye View"
+msgstr "Uključi pogled iz ptičije perspektive"
+
+#: part/dotgraphview.cpp:478
+#, kde-format
+msgid "Enables or disables the Bird's-eye View"
+msgstr "Uključuje ili isključuje pogled iz ptičije perspektive"
+
+#: part/dotgraphview.cpp:484
+#, kde-format
+msgctxt "@title:menu"
+msgid "Bird's-Eye View Position"
+msgstr "Položaj pogleda iz ptičije perspektive"
+
+#: part/dotgraphview.cpp:485
+#, kde-format
+msgid "Allows the Bird's-eye View to be setup."
+msgstr "Omogućava podešavanje pogleda iz ptičije perspektive."
+
+#: part/dotgraphview.cpp:487
+#, kde-format
+msgctxt "@item:inmenu bev position"
+msgid "Top Left"
+msgstr "Gore lijevo"
+
+#: part/dotgraphview.cpp:488
+#, kde-format
+msgid "Puts the Bird's-eye View in the top-left corner."
+msgstr "Postavlja pogled iz ptičije perspektive u gornji lijevi ugao."
+
+#: part/dotgraphview.cpp:493
+#, kde-format
+msgctxt "@item:inmenu bev position"
+msgid "Top Right"
+msgstr "Gore desno"
+
+#: part/dotgraphview.cpp:494
+#, kde-format
+msgid "Puts the Bird's-eye View in the top-right corner."
+msgstr "Postavlja pogled iz ptičije perspektive u gornji desni ugao."
+
+#: part/dotgraphview.cpp:499
+#, kde-format
+msgctxt "@item:inmenu bev position"
+msgid "Bottom Left"
+msgstr "Dolje lijevo"
+
+#: part/dotgraphview.cpp:500
+#, kde-format
+msgid "Puts the Bird's-eye View in the bottom-left corner."
+msgstr "Postavlja pogled iz ptičije perspektive u donji lijevi ugao."
+
+#: part/dotgraphview.cpp:505
+#, kde-format
+msgctxt "@item:inmenu bev position"
+msgid "Bottom Right"
+msgstr "Dolje desno"
+
+#: part/dotgraphview.cpp:506
+#, kde-format
+msgid "Puts the Bird's-eye View in the bottom-right corner."
+msgstr "Postavlja pogled iz ptičije perspektive u donji desni ugao."
+
+#: part/dotgraphview.cpp:511
+#, kde-format
+msgctxt "@item:inmenu bev position"
+msgid "Automatic"
+msgstr "Automatski"
+
+#: part/dotgraphview.cpp:512
+#, kde-format
+msgid ""
+"Let KGraphViewer automatically choose the position of the Bird's-eye View."
+msgstr ""
+"Neka KGraphViewer automatski izabere položaj pogleda iz ptičije perspektive."
+
+#: part/dotgraphview.cpp:557
+#, kde-format
+msgctxt "@title:menu"
+msgid "Layout"
+msgstr "Raspored"
+
+#: part/dotgraphview.cpp:560
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Specify Layout Command…"
+msgstr "Zadaj naredbu rasporeda…"
+
+#: part/dotgraphview.cpp:562
+#, kde-format
+msgid ""
+"Specify yourself the layout command to use. Given a dot file, it should "
+"produce an xdot file on its standard output."
+msgstr ""
+"Sami zadajte naredbu rasporeda. Za dati DOT fajl, ona treba da na "
+"standardnom izlazu proizvede xdot fajl."
+
+#: part/dotgraphview.cpp:564
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Reset Layout Command to Default"
+msgstr "Resetuj naredbu rasporeda na podrazumijevanu"
+
+#: part/dotgraphview.cpp:566
+#, kde-format
+msgid ""
+"Resets the layout command to use to the default depending on the graph type "
+"(directed or not)."
+msgstr ""
+"Resetuje naredbu rasporeda na podrazumijevanu prema vrsti grafika (usmjeren "
+"ili neusmjeren)."
+
+#: part/dotgraphview.cpp:600
+#, kde-format
+msgid "Select file"
+msgstr "Izbor fajla"
+
+#: part/dotgraphview.cpp:614
+#, kde-format
+msgid "Graph SVG Generated by KGraphViewer"
+msgstr "SVG grafik napravljen programom KGraphViewer"
+
+#: part/dotgraphview.cpp:615
+#, kde-format
+msgid "Graph SVG Generated by KGraphViewer."
+msgstr "SVG grafik napravljen programom KGraphViewer."
+
+#: part/dotgraphview.cpp:662
+#, kde-format
+msgid ""
+"<h1>Graphviz DOT format graph visualization</h1><p>If the graph is larger "
+"than the widget area, an overview panner is shown in one edge. Choose "
+"through the context menu if the optimal position of this overview should be "
+"automatically computed or put it where you want.</p><h2>How to work with it?"
+"</h2><ul><li>To move the graph, you can:  <ul>    <li>click & drag it</"
+"li>    <li>use the elevators</li>    <li>press the arrows keys</li>    "
+"<li>click somewhere in the panner view</li>    <li>use the mouse wheel (up "
+"and down with no modifier, left and right with the <Alt> key pressed)</"
+"li>    <li>or click & drag the panner view</li>  </ul></li><li>To zoom, you "
+"can either use the zoom in and zoom out toolbar buttons, or click on the "
+"<Shift> key while rolling your mouse wheel.</li><li>Try the contextual menu "
+"(usually by right-clicking) to discover other possibilities.</li><li>Try the "
+"<tt>Print preview</tt> or the <tt>Page setup</tt> buttons to explore the "
+"printing options.</li></ul>"
+msgstr ""
+"<h1>Vizuelizacija grafika u DOT formatu programa Graphviz</h1><p>Ako je "
+"grafik veći od površine vidžeta, uz jednu ivicu se prikazuje pregledni "
+"panel. U kontekstnom meniju izaberite da li se najbolji položaj ovog "
+"pregleda izračunava automatski, ili ga postavite gdje želite.</p><h2>Kako se "
+"koristi?</h2><ul><li>Grafik možete da pomijerate na sljedeće načine:  "
+"<ul>    <li>kliknite na njega i prevucite ga</li>    <li>upotrijebite "
+"klizačke trake</li>    <li>pritiskajte tastere sa strelicama</li>    "
+"<li>kliknite negdje u preglednom panelu</li>    <li>upotrijebite točkić miša "
+"(gore i dolje bez modifikatora, lijevo i desno uz pritisnut taster Alt)</"
+"li>    <li>ili kliknite na pregledni panel i prevucite</li>  </ul></"
+"li><li>Uveličanje mijenjate dugmadima za uveličavanje i umanjivanje na traci "
+"alatki, ili okretanjem točkića miša uz pritisnut taster Shift.</"
+"li><li>Isprobajte kontekstni meni (obično na desni klik) da otkrijete druge "
+"mogućnosti.</li><li>Isprobajte dugmad <tt>Pregled pred štampanje</tt> i "
+"<tt>Podesi stranicu</tt> da istražite opcije štampanja.</li></ul>"
+
+#: part/dotgraphview.cpp:817
+#, kde-format
+msgid "no graph loaded"
+msgstr "Nije učitan nijedan grafik"
+
+#: part/dotgraphview.cpp:933 part/dotgraphview.cpp:954
+#: part/dotgraphview.cpp:1001
+#, kde-format
+msgid "graph %1 is getting loaded…"
+msgstr "Učitavam grafik %1…"
+
+#: part/dotgraphview.cpp:941
+#, kde-format
+msgid "error parsing file %1"
+msgstr "Greška pri raščlanjivanju fajla %1"
+
+#: part/dotgraphview.cpp:1646
+#, kde-format
+msgid "Reload Confirmation"
+msgstr "Potvrda ponovnog učitavanja"
+
+#: part/dotgraphview.cpp:1646
+#, kde-format
+msgid ""
+"The file %1 has been modified on disk.\n"
+"Do you want to reload it?"
+msgstr ""
+"Fajl %1 je izmijenjen na disku.\n"
+"Želite li da ga ponovo učitate?"
+
+#: part/dotgraphview.cpp:1732
+#, kde-format
+msgid "Layout Command"
+msgstr "Naredba rasporeda"
+
+#: part/dotgraphview.cpp:1733
+#, kde-format
+msgid ""
+"Specify here the command that will be used to layout the graph.\n"
+"The command MUST write its results on stdout in xdot format."
+msgstr ""
+"Ovdje zadajte naredbu kojom će se rasporediti grafik.\n"
+"Naredba MORA da upisuje svoje rezultate na standardni izlaz u formatu xdot."
+
+#: part/dotgraphview.cpp:2182
+#, kde-format
+msgid "Failed to open %1"
+msgstr "Ne mogu da otvorim %1"
+
+#: part/kgraphviewer_part.cpp:84
+#, kde-format
+msgid "Print the graph using current page setup settings"
+msgstr "Štampaj grafik prema trenutnim postavkama stranice"
+
+#: part/kgraphviewer_part.cpp:87
+#, kde-format
+msgid "Open the print preview window"
+msgstr "Otvori prozor pregleda pred štampanje"
+
+#: part/kgraphviewer_part.cpp:92
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Page Setup…"
+msgstr "Podesi stranicu…"
+
+#: part/kgraphviewer_part.cpp:93
+#, kde-format
+msgid "Opens the Page Setup dialog to allow graph printing to be setup"
+msgstr ""
+"Otvara dijalog za podešavanje stranice, u kojem se podešava štampanje grafika"
+
+#: part/kgraphviewer_part.cpp:96
+#, kde-format
+msgid "Reload the current graph from file"
+msgstr "Ponovo učitaj trenutni grafik iz fajla"
+
+#. i18n: ectx: Menu (file)
+#: part/kgraphviewer_part.rc:4
+#, kde-format
+msgid "&File"
+msgstr "&Fajl"
+
+#. i18n: ectx: Menu (view)
+#: part/kgraphviewer_part.rc:11
+#, kde-format
+msgid "&View"
+msgstr "&Prikaz"
+
+#: part/KgvPageLayout.cpp:69
+msgctxt "Page size"
+msgid "Screen"
+msgstr "ekran"
+
+#: part/KgvPageLayout.cpp:70
+msgctxt "Page size"
+msgid "Custom"
+msgstr "posebna"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: part/KgvPageLayoutColumnsBase.ui:27
+#, kde-format
+msgid "Columns:"
+msgstr "Kolone:"
+
+#. i18n: ectx: property (text), widget (QLabel, labelSpacing)
+#: part/KgvPageLayoutColumnsBase.ui:37
+#, kde-format
+msgid "Column spacing:"
+msgstr "Razmak kolona:"
+
+#: part/KgvPageLayoutDia.cpp:53
+#, kde-format
+msgid "Page Preview"
+msgstr "Pregled stranice"
+
+#: part/KgvPageLayoutDia.cpp:268
+#, kde-format
+msgid "Page Size & Margins"
+msgstr "Veličina stranice i margina"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox1)
+#: part/KgvPageLayoutHeaderBase.ui:17
+#, kde-format
+msgid "Header"
+msgstr "Zaglavlje"
+
+#. i18n: ectx: property (text), widget (QCheckBox, rhFirst)
+#: part/KgvPageLayoutHeaderBase.ui:23
+#, kde-format
+msgid "Different header for the first page"
+msgstr "Drugačije zaglavlje na prvoj strani"
+
+#. i18n: ectx: property (text), widget (QCheckBox, rhEvenOdd)
+#: part/KgvPageLayoutHeaderBase.ui:30
+#, kde-format
+msgid "Different header for even and odd pages"
+msgstr "Drugačije zaglavlje na parnim i neparnim stranama"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3)
+#: part/KgvPageLayoutHeaderBase.ui:55
+#, kde-format
+msgid "Spacing between header and body:"
+msgstr "Razmak između zaglavlja i tijela:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox2)
+#: part/KgvPageLayoutHeaderBase.ui:77
+#, kde-format
+msgid "Footer"
+msgstr "Podnožje"
+
+#. i18n: ectx: property (text), widget (QCheckBox, rfFirst)
+#: part/KgvPageLayoutHeaderBase.ui:83
+#, kde-format
+msgid "Different footer for the first page"
+msgstr "Drugačije podnožje na prvoj strani"
+
+#. i18n: ectx: property (text), widget (QCheckBox, rfEvenOdd)
+#: part/KgvPageLayoutHeaderBase.ui:90
+#, kde-format
+msgid "Different footer for even and odd pages"
+msgstr "Drugačije podnožje na parnim i neparnim stranama"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel4)
+#: part/KgvPageLayoutHeaderBase.ui:115
+#, kde-format
+msgid "Spacing between footer and body:"
+msgstr "Razmak između podnožja i tijela:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox3)
+#: part/KgvPageLayoutHeaderBase.ui:137
+#, kde-format
+msgid "Footnote/Endnote"
+msgstr "Fusnota/zabilješka"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel5)
+#: part/KgvPageLayoutHeaderBase.ui:159
+#, kde-format
+msgid "Spacing between footnote and body:"
+msgstr "Razmak između fusnote i tijela:"
+
+#: part/KgvPageLayoutSize.cpp:59
+#, kde-format
+msgid "Unit:"
+msgstr "Jedinice:"
+
+#: part/KgvPageLayoutSize.cpp:72
+#, kde-format
+msgid "All values are given in %1."
+msgstr "Sve vrijednosti su izražene u jedinici: %1."
+
+#: part/KgvPageLayoutSize.cpp:77
+#, kde-format
+msgid "Page Size"
+msgstr "Veličina stranice"
+
+#: part/KgvPageLayoutSize.cpp:86
+#, kde-format
+msgid "&Size:"
+msgstr "&Veličina:"
+
+#: part/KgvPageLayoutSize.cpp:107
+#, kde-format
+msgid "&Width:"
+msgstr "&Širina:"
+
+#: part/KgvPageLayoutSize.cpp:118
+#, kde-format
+msgid "&Height:"
+msgstr "Vi&sina:"
+
+#: part/KgvPageLayoutSize.cpp:132
+#, kde-format
+msgid "Orientation"
+msgstr "Usmjerenje"
+
+#: part/KgvPageLayoutSize.cpp:136
+#, kde-format
+msgid "&Portrait"
+msgstr "&Portret"
+
+#: part/KgvPageLayoutSize.cpp:140
+#, kde-format
+msgid "La&ndscape"
+msgstr "Pe&jzaž"
+
+#: part/KgvPageLayoutSize.cpp:148
+#, kde-format
+msgid "Margins"
+msgstr "Margine"
+
+#: part/KgvPageLayoutSize.cpp:371 part/KgvPageLayoutSize.cpp:375
+#, kde-format
+msgid "Page Layout Problem"
+msgstr "Problem sa rasporedom stranice"
+
+#: part/KgvPageLayoutSize.cpp:371
+#, kde-format
+msgid "The page width is smaller than the left and right margins."
+msgstr "Širina stranice je manja od zbira lijeve i desne margine."
+
+#: part/KgvPageLayoutSize.cpp:375
+#, kde-format
+msgid "The page height is smaller than the top and bottom margins."
+msgstr "Visina stranice je manja od zbira gornje i donje margine."
+
+#: part/KgvUnit.cpp:52
+#, kde-format
+msgid "Millimeters (mm)"
+msgstr "milimetri (mm)"
+
+#: part/KgvUnit.cpp:54
+#, kde-format
+msgid "Centimeters (cm)"
+msgstr "centimetri (cm)"
+
+#: part/KgvUnit.cpp:56
+#, kde-format
+msgid "Decimeters (dm)"
+msgstr "decimetri (dm)"
+
+#: part/KgvUnit.cpp:58
+#, kde-format
+msgid "Inches (in)"
+msgstr "inči (in)"
+
+#: part/KgvUnit.cpp:60
+#, kde-format
+msgid "Pica (pi)"
+msgstr "pike (pi)"
+
+#: part/KgvUnit.cpp:62
+#, kde-format
+msgid "Didot (dd)"
+msgstr "dido (dd)"
+
+#: part/KgvUnit.cpp:64
+#, kde-format
+msgid "Cicero (cc)"
+msgstr "cicero (cc)"
+
+#: part/KgvUnit.cpp:66
+#, kde-format
+msgid "Points (pt)"
+msgstr "tačke (pt)"
+
+#: part/KgvUnit.cpp:68
+#, kde-format
+msgid "Error."
+msgstr "Greška."
+
+#: part/pannerview.cpp:59
+#, kde-format
+msgid "View of the complete graph. Click and drag to move the visible part."
+msgstr ""
+"Prikaz cijelog grafika. Kliknite i prevucite da pomjerite vidljivi dio."
+
+#: part/pannerview.cpp:61
+#, kde-format
+msgid ""
+"<h1>View of the Complete Graph</h1><p>Single clicking somewhere without the "
+"red square will move the center of the view to where the mouse was clicked.</"
+"p><p>Clicking and dragging within the red square will cause the view to "
+"follow the movement.</p>"
+msgstr ""
+"<h1>Prikaz cijelog grafika</h1><p>Jedan klik bilo gdje izvan crvenog "
+"kvadrata pomijera središte prikaza na mjesto klika.</p><p>Ako kliknete "
+"unutar crvenog kvadrata i prevlačite, prikaz prati to kretanje.</p>"
+
+#: part/simpleprintingcommand.cpp:78
+#, kde-format
+msgid "Print Preview"
+msgstr "Pregled pred štampanje"
+
+#: part/simpleprintingengine.cpp:190 part/simpleprintpreviewwindow.cpp:209
+#: part/simpleprintpreviewwindow.cpp:227
+#, kde-format
+msgctxt "Page (number) of (total)"
+msgid "Page %1 of %2"
+msgstr "Stranica %1 od %2"
+
+#: part/simpleprintingengine.cpp:192
+#, kde-format
+msgid "Page %1"
+msgstr "Stranica %1"
+
+#: part/simpleprintingpagesetup.cpp:85
+#, kde-format
+msgid "Print Preview…"
+msgstr "Pregled pred štampanje…"
+
+#: part/simpleprintingpagesetup.cpp:88
+#, kde-format
+msgid "Font…"
+msgstr "Font…"
+
+#: part/simpleprintingpagesetup.cpp:89
+#, kde-format
+msgid "Changes font for title text."
+msgstr "Mijenja font za tekst naslova."
+
+#: part/simpleprintingpagesetup.cpp:95
+#, kde-format
+msgid "<qt><h2>Page Setup for Printing Graph \"%1\"</h2></qt>"
+msgstr "<qt><h2>Podešavanje stranice za štampanje grafika „%1“</h2></qt>"
+
+#: part/simpleprintingpagesetup.cpp:100
+#, kde-format
+msgid "Saves settings for this setup as default."
+msgstr "Upisuje ove postavke kao podrazumijevane."
+
+#: part/simpleprintingpagesetup.cpp:103
+#, kde-format
+msgid "Adds date and time to the header."
+msgstr "Dodaje datum i vrijeme u zaglavlje."
+
+#: part/simpleprintingpagesetup.cpp:104
+#, kde-format
+msgid "Adds page numbers to the footer."
+msgstr "Dodaje brojeve stranica u podnožje."
+
+#: part/simpleprintingpagesetup.cpp:105
+#, kde-format
+msgid "Adds table borders."
+msgstr "Dodaje okvir tabele."
+
+#: part/simpleprintingpagesetup.cpp:113
+#, kde-format
+msgid "Change Page Size and Margins…"
+msgstr "Promijeni veličinu stranice i margine…"
+
+#: part/simpleprintingpagesetup.cpp:114
+#, kde-format
+msgid "Changes page size and margins."
+msgstr "Mijenja veličinu stranice i margine."
+
+#: part/simpleprintingpagesetup.cpp:164
+#, kde-format
+msgid "Chosen font looks like this"
+msgstr "Izabrani font izgleda ovako"
+
+#: part/simpleprintingpagesetup.cpp:180
+#, kde-format
+msgid "Portrait"
+msgstr "portret"
+
+#: part/simpleprintingpagesetup.cpp:180
+#, kde-format
+msgid "Landscape"
+msgstr "pejzaž"
+
+#: part/simpleprintingpagesetup.cpp:180
+#, kde-format
+msgid "margins:"
+msgstr "margine:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2)
+#: part/simpleprintingpagesetupbase.ui:64
+#, kde-format
+msgid "Pa&ge font:"
+msgstr "&Font stranice:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox1)
+#: part/simpleprintingpagesetupbase.ui:93
+#, kde-format
+msgid "Page Size && Margins"
+msgstr "Veličina stranice i margina"
+
+#. i18n: ectx: property (text), widget (QCheckBox, addTableBordersCheckbox)
+#: part/simpleprintingpagesetupbase.ui:118
+#, kde-format
+msgid "Add &borders"
+msgstr "Dodaj &okvir"
+
+#. i18n: ectx: property (text), widget (QCheckBox, addDateTimeCheckbox)
+#: part/simpleprintingpagesetupbase.ui:125
+#, kde-format
+msgid "Add date and time"
+msgstr "Dodaj datum i vrijeme"
+
+#. i18n: ectx: property (text), widget (QCheckBox, addPageNumbersCheckbox)
+#: part/simpleprintingpagesetupbase.ui:148
+#, kde-format
+msgid "Add page numbers"
+msgstr "Dodaj brojeve strana"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox4)
+#: part/simpleprintingpagesetupbase.ui:159
+#, kde-format
+msgid "Number of pages to fit on"
+msgstr "Broj strana na koje treba stati"
+
+#. i18n: ectx: property (text), widget (QRadioButton, naturalSizeRadioButton)
+#: part/simpleprintingpagesetupbase.ui:167
+#, kde-format
+msgid "&Natural size"
+msgstr "&Prirodna veličina"
+
+#. i18n: ectx: property (text), widget (QRadioButton, fitToOnePageRadioButton)
+#: part/simpleprintingpagesetupbase.ui:174
+#, kde-format
+msgid "Fit &to one page"
+msgstr "Uklopi u &jednu stranu"
+
+#. i18n: ectx: property (text), widget (QRadioButton, fitToSeveralPagesRadioButton)
+#: part/simpleprintingpagesetupbase.ui:181
+#, kde-format
+msgid "F&it to several pages"
+msgstr "Uklopi u &više strana"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: part/simpleprintingpagesetupbase.ui:192
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Horizontally:"
+msgstr "Vodoravno:"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: part/simpleprintingpagesetupbase.ui:202
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Vertically:"
+msgstr "Uspravno:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, maintainAspectCheckBox)
+#: part/simpleprintingpagesetupbase.ui:212
+#, kde-format
+msgctxt "@option:check"
+msgid "Preserve aspect ratio:"
+msgstr "Održi proporciju:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel6)
+#: part/simpleprintingpagesetupbase.ui:228
+#, kde-format
+msgid "Related actions:"
+msgstr "Povezane radnje:"
+
+#: part/simpleprintpreviewwindow.cpp:58
+#, kde-format
+msgid "%1 - Print Preview - %2"
+msgstr "%1 — pregled pred štampanje — %2"
+
+#: part/simpleprintpreviewwindow.cpp:73
+#, kde-format
+msgid "&Page setup"
+msgstr "Podesi &stranicu"
+
+#: part/simpleprintpreviewwindow.cpp:112
+#, kde-format
+msgid "Previous Page"
+msgstr "Prethodna stranica"
+
+#: part/simpleprintpreviewwindow.cpp:122
+#, kde-format
+msgid "Next Page"
+msgstr "Sljedeća stranica"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: preferencesAppearance.ui:19
+#, kde-format
+msgid "Default background color:"
+msgstr "Podrazumijevana boja pozadine:"
+
+#. i18n: ectx: property (text), widget (QLabel, note)
+#: preferencesAppearance.ui:51
+#, kde-format
+msgid "Note: this will be overridden if the graph has its own background color"
+msgstr "Napomena: ovo će biti potisnuto ako grafik ima sopstvenu boju pozadine"
+
+#. i18n: ectx: property (title), widget (QGroupBox, openInExistingWindowMode)
+#: preferencesOpenInExistingWindow.ui:17
+#, kde-format
+msgid "Open in existing window"
+msgstr "Otvori u postojećem prozoru"
+
+#. i18n: ectx: property (text), widget (QRadioButton, yes)
+#: preferencesOpenInExistingWindow.ui:23 preferencesReload.ui:26
+#: preferencesReopenPreviouslyOpenedFiles.ui:29
+#, kde-format
+msgid "&Yes"
+msgstr "&Da"
+
+#. i18n: ectx: property (text), widget (QRadioButton, no)
+#: preferencesOpenInExistingWindow.ui:30 preferencesReload.ui:33
+#: preferencesReopenPreviouslyOpenedFiles.ui:36
+#, kde-format
+msgid "&No"
+msgstr "&Ne"
+
+#. i18n: ectx: property (text), widget (QRadioButton, ask)
+#: preferencesOpenInExistingWindow.ui:37
+#: preferencesReopenPreviouslyOpenedFiles.ui:43
+#, kde-format
+msgid "As&k"
+msgstr "&Pitaj"
+
+#. i18n: ectx: property (title), widget (QGroupBox, parsingMode)
+#: preferencesParsing.ui:17
+#, kde-format
+msgid "Parse using:"
+msgstr "Način raščlanjivanja:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, external)
+#: preferencesParsing.ui:26
+#, kde-format
+msgid "E&xternal command"
+msgstr "&Spoljašnja naredba"
+
+#. i18n: ectx: property (text), widget (QRadioButton, internal)
+#: preferencesParsing.ui:33
+#, kde-format
+msgid "Internal &library"
+msgstr "&Unutrašnja biblioteka"
+
+#. i18n: ectx: property (title), widget (QGroupBox, reloadOnChangeMode)
+#: preferencesReload.ui:17
+#, kde-format
+msgid "Reload files modified on disk"
+msgstr "Učitaj ponovo fajlove koji su izmijenjeni"
+
+#. i18n: ectx: property (text), widget (QRadioButton, ask)
+#: preferencesReload.ui:40
+#, kde-format
+msgid "&Ask"
+msgstr "&Pitaj"
+
+#. i18n: ectx: property (title), widget (QGroupBox, reopenPreviouslyOpenedFilesMode)
+#: preferencesReopenPreviouslyOpenedFiles.ui:17
+#, kde-format
+msgid "Reopen previously opened files"
+msgstr "Otvori fajlove koji su bili otvoreni"
