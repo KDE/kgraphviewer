@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgraphviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:55+0000\n"
+"POT-Creation-Date: 2027-01-01 00:58+0000\n"
 "PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
@@ -487,120 +487,102 @@ msgstr ""
 "komandai manuāli norādītu <tt>G</tt> opciju, ierakstiet: <tt>dot -"
 "Gname=MansGrafiks -Txdot </tt>"
 
-#: part/dotgraphview.cpp:453
-#, kde-format
-msgctxt "@title:menu"
-msgid "Export Graph"
-msgstr "Eksportēt shēmu"
-
-#: part/dotgraphview.cpp:454
-#, kde-format
-msgid "Allows the graph to be exported in another format."
-msgstr "Ļauj shēmu eksportēt citā formātā."
-
-#: part/dotgraphview.cpp:456
-#, kde-format
-msgid ""
-"Use the Export Graph menu to export the graph in another format. There is "
-"currently only one export format supported: as a PNG image."
-msgstr ""
-"Izmantojiet shēmas eksportēšanas izvēlni, lai eksportētu shēmu citā formātā. "
-"Šobrīd programma atbalsta tikai vienu eksporta formātu — PNG attēlu."
-
-#: part/dotgraphview.cpp:459
-#, kde-format
+#: part/dotgraphview.cpp:452
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "As Image…"
 msgctxt "@action:inmenu"
-msgid "As Image…"
+msgid "Export As Image…"
 msgstr "Kā attēlu…"
 
-#: part/dotgraphview.cpp:460
+#: part/dotgraphview.cpp:453
 #, kde-format
 msgid "Export the graph to an image file."
 msgstr "Eksportēt shēmu attēla datnē."
 
-#: part/dotgraphview.cpp:470
+#: part/dotgraphview.cpp:459
 #, no-c-format, kde-format
 msgid "Zoom in by 10% on the currently viewed graph"
 msgstr "Tuvināt par 10 % šobrīd apskatītajā shēmā"
 
-#: part/dotgraphview.cpp:474
+#: part/dotgraphview.cpp:463
 #, no-c-format, kde-format
 msgid "Zoom out by 10% from the currently viewed graph"
 msgstr "Tālināt par 10 % šobrīd apskatītajā shēmā"
 
-#: part/dotgraphview.cpp:477
+#: part/dotgraphview.cpp:466
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable Bird's-Eye View"
 msgstr "Ieslēgt putna lidojuma skatu"
 
-#: part/dotgraphview.cpp:478
+#: part/dotgraphview.cpp:467
 #, kde-format
 msgid "Enables or disables the Bird's-eye View"
 msgstr "Ieslēdz vai izslēdz putna lidojuma skatu"
 
-#: part/dotgraphview.cpp:484
+#: part/dotgraphview.cpp:473
 #, kde-format
 msgctxt "@title:menu"
 msgid "Bird's-Eye View Position"
 msgstr "Putna lidojuma skata pozīcija"
 
-#: part/dotgraphview.cpp:485
+#: part/dotgraphview.cpp:474
 #, kde-format
 msgid "Allows the Bird's-eye View to be setup."
 msgstr "Ļauj iestatīt putna lidojuma skatu."
 
-#: part/dotgraphview.cpp:487
+#: part/dotgraphview.cpp:476
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Top Left"
 msgstr "Augšā pa kreisi"
 
-#: part/dotgraphview.cpp:488
+#: part/dotgraphview.cpp:477
 #, kde-format
 msgid "Puts the Bird's-eye View in the top-left corner."
 msgstr "Putna lidojuma skatu novieto augšējā kreisajā stūrī."
 
-#: part/dotgraphview.cpp:493
+#: part/dotgraphview.cpp:482
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Top Right"
 msgstr "Augšā pa labi"
 
-#: part/dotgraphview.cpp:494
+#: part/dotgraphview.cpp:483
 #, kde-format
 msgid "Puts the Bird's-eye View in the top-right corner."
 msgstr "Putna lidojuma skatu novieto augšējā labajā stūrī."
 
-#: part/dotgraphview.cpp:499
+#: part/dotgraphview.cpp:488
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Bottom Left"
 msgstr "Apakšā pa kreisi"
 
-#: part/dotgraphview.cpp:500
+#: part/dotgraphview.cpp:489
 #, kde-format
 msgid "Puts the Bird's-eye View in the bottom-left corner."
 msgstr "Putna lidojuma skatu novieto apakšējā kreisajā stūrī."
 
-#: part/dotgraphview.cpp:505
+#: part/dotgraphview.cpp:494
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Bottom Right"
 msgstr "Apakšā pa labi"
 
-#: part/dotgraphview.cpp:506
+#: part/dotgraphview.cpp:495
 #, kde-format
 msgid "Puts the Bird's-eye View in the bottom-right corner."
 msgstr "Putna lidojuma skatu novieto apakšējā labajā stūrī."
 
-#: part/dotgraphview.cpp:511
+#: part/dotgraphview.cpp:500
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Automatic"
 msgstr "Automātisks"
 
-#: part/dotgraphview.cpp:512
+#: part/dotgraphview.cpp:501
 #, kde-format
 msgid ""
 "Let KGraphViewer automatically choose the position of the Bird's-eye View."
@@ -608,19 +590,19 @@ msgstr ""
 "Atļaut „KGraphViewer“ automātiski izvēlēties putna lidojuma skata atrašanās "
 "vietu."
 
-#: part/dotgraphview.cpp:557
+#: part/dotgraphview.cpp:546
 #, kde-format
 msgctxt "@title:menu"
 msgid "Layout"
 msgstr "Izkārtojums"
 
-#: part/dotgraphview.cpp:560
+#: part/dotgraphview.cpp:549
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Specify Layout Command…"
 msgstr "Norādīt izkārtojuma komandu…"
 
-#: part/dotgraphview.cpp:562
+#: part/dotgraphview.cpp:551
 #, kde-format
 msgid ""
 "Specify yourself the layout command to use. Given a dot file, it should "
@@ -629,13 +611,13 @@ msgstr ""
 "Norādiet izmantojamo izkārtojuma komandu. Saņemot „dot“ datni, tai standarta "
 "izvadē jāizveido „xdot“ datne."
 
-#: part/dotgraphview.cpp:564
+#: part/dotgraphview.cpp:553
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reset Layout Command to Default"
 msgstr "Atiestatīt izkārtojuma komandu uz noklusējumu"
 
-#: part/dotgraphview.cpp:566
+#: part/dotgraphview.cpp:555
 #, kde-format
 msgid ""
 "Resets the layout command to use to the default depending on the graph type "
@@ -644,22 +626,22 @@ msgstr ""
 "Atiestata izkārtojuma komandu, ko izmantot kā noklusējumu atkarībā no shēmas "
 "tipa (orientēta vai neorientēta)."
 
-#: part/dotgraphview.cpp:600
+#: part/dotgraphview.cpp:589
 #, kde-format
 msgid "Select file"
 msgstr "Atlasīt datni"
 
-#: part/dotgraphview.cpp:614
+#: part/dotgraphview.cpp:603
 #, kde-format
 msgid "Graph SVG Generated by KGraphViewer"
 msgstr "Shēmas SVG, ģenerēja „KGraphViewer“"
 
-#: part/dotgraphview.cpp:615
+#: part/dotgraphview.cpp:604
 #, kde-format
 msgid "Graph SVG Generated by KGraphViewer."
 msgstr "Shēmas SVG, ģenerēja „KGraphViewer“."
 
-#: part/dotgraphview.cpp:662
+#: part/dotgraphview.cpp:651
 #, kde-format
 msgid ""
 "<h1>Graphviz DOT format graph visualization</h1><p>If the graph is larger "
@@ -693,28 +675,28 @@ msgstr ""
 "spiežot uz <tt>Drukas priekšskatījuma</tt> vai <tt>Lapas iestatīšanas</tt> "
 "pogām.</li></ul>"
 
-#: part/dotgraphview.cpp:817
+#: part/dotgraphview.cpp:806
 #, kde-format
 msgid "no graph loaded"
 msgstr "shēma nav ielādēta"
 
-#: part/dotgraphview.cpp:933 part/dotgraphview.cpp:954
-#: part/dotgraphview.cpp:1001
+#: part/dotgraphview.cpp:922 part/dotgraphview.cpp:943
+#: part/dotgraphview.cpp:990
 #, kde-format
 msgid "graph %1 is getting loaded…"
 msgstr "notiek „%1“ shēmas ielāde…"
 
-#: part/dotgraphview.cpp:941
+#: part/dotgraphview.cpp:930
 #, kde-format
 msgid "error parsing file %1"
 msgstr "kļūda, parsējot datni „%1“"
 
-#: part/dotgraphview.cpp:1646
+#: part/dotgraphview.cpp:1635
 #, kde-format
 msgid "Reload Confirmation"
 msgstr "Pārlādes apstiprinājums"
 
-#: part/dotgraphview.cpp:1646
+#: part/dotgraphview.cpp:1635
 #, kde-format
 msgid ""
 "The file %1 has been modified on disk.\n"
@@ -723,12 +705,12 @@ msgstr ""
 "Datne „%1“ ir izmainīta diskā.\n"
 "Vai vēlaties to pārlādēt?"
 
-#: part/dotgraphview.cpp:1732
+#: part/dotgraphview.cpp:1721
 #, kde-format
 msgid "Layout Command"
 msgstr "Izkārtojuma komanda"
 
-#: part/dotgraphview.cpp:1733
+#: part/dotgraphview.cpp:1722
 #, kde-format
 msgid ""
 "Specify here the command that will be used to layout the graph.\n"
@@ -738,7 +720,7 @@ msgstr ""
 "Komandai OBLIGĀTI rezultāts jāizvada standarta izvadē („stdout“) „xdot“ "
 "formātā."
 
-#: part/dotgraphview.cpp:2182
+#: part/dotgraphview.cpp:2171
 #, kde-format
 msgid "Failed to open %1"
 msgstr "Neizdevās atvērt „%1“"
@@ -1019,7 +1001,9 @@ msgid "Page %1"
 msgstr "%1. lapa"
 
 #: part/simpleprintingpagesetup.cpp:85
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Print Preview…"
+msgctxt "@action:button Open print preview dialog"
 msgid "Print Preview…"
 msgstr "Drukas priekšskatījums…"
 
@@ -1263,6 +1247,21 @@ msgstr "&Jautāt"
 #, kde-format
 msgid "Reopen previously opened files"
 msgstr "No jauna atvērt iepriekš atvērtas datnes"
+
+#~ msgctxt "@title:menu"
+#~ msgid "Export Graph"
+#~ msgstr "Eksportēt shēmu"
+
+#~ msgid "Allows the graph to be exported in another format."
+#~ msgstr "Ļauj shēmu eksportēt citā formātā."
+
+#~ msgid ""
+#~ "Use the Export Graph menu to export the graph in another format. There is "
+#~ "currently only one export format supported: as a PNG image."
+#~ msgstr ""
+#~ "Izmantojiet shēmas eksportēšanas izvēlni, lai eksportētu shēmu citā "
+#~ "formātā. Šobrīd programma atbalsta tikai vienu eksporta formātu — PNG "
+#~ "attēlu."
 
 #~ msgid "Print Preview..."
 #~ msgstr "Drukas priekšskatījums..."

@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgraphviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:55+0000\n"
+"POT-Creation-Date: 2027-01-01 00:58+0000\n"
 "PO-Revision-Date: 2024-12-24 20:39+0530\n"
 "Last-Translator: kali <shreekantkalwar@gmail.com>\n"
 "Language-Team: Sanskrit <kde-i18n-doc@kde.org>\n"
@@ -483,138 +483,120 @@ msgstr ""
 "प्रारूपेण आलेखं जनयिष्यति । यथा, dot आदेशाय <tt>G</tt> विकल्पं स्वहस्तेन निर्दिष्टुं, "
 "टङ्कयन्तु: <tt>dot -Gname=MyGraphName -Txdot </tt>"
 
-#: part/dotgraphview.cpp:453
-#, kde-format
-msgctxt "@title:menu"
-msgid "Export Graph"
-msgstr "निर्यात आलेख"
-
-#: part/dotgraphview.cpp:454
-#, kde-format
-msgid "Allows the graph to be exported in another format."
-msgstr "अन्यस्मिन् प्रारूपे आलेखस्य निर्यातं कर्तुं शक्नोति ।"
-
-#: part/dotgraphview.cpp:456
-#, kde-format
-msgid ""
-"Use the Export Graph menu to export the graph in another format. There is "
-"currently only one export format supported: as a PNG image."
-msgstr ""
-"अन्यस्मिन् प्रारूपेण ग्राफ् निर्यातयितुं Export Graph मेन्यू इत्यस्य उपयोगं कुर्वन्तु । सम्प्रति "
-"केवलं एकं निर्यातस्वरूपं समर्थितम् अस्ति: PNG प्रतिबिम्बरूपेण ।"
-
-#: part/dotgraphview.cpp:459
-#, kde-format
+#: part/dotgraphview.cpp:452
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "As Image…"
 msgctxt "@action:inmenu"
-msgid "As Image…"
+msgid "Export As Image…"
 msgstr "यथा इमेज…"
 
-#: part/dotgraphview.cpp:460
+#: part/dotgraphview.cpp:453
 #, kde-format
 msgid "Export the graph to an image file."
 msgstr "आलेखं चित्रसञ्चिकायां निर्यातयन्तु ।"
 
-#: part/dotgraphview.cpp:470
+#: part/dotgraphview.cpp:459
 #, no-c-format, kde-format
 msgid "Zoom in by 10% on the currently viewed graph"
 msgstr "सम्प्रति दृष्टे आलेखे १०% जूम् इन कुर्वन्तु"
 
-#: part/dotgraphview.cpp:474
+#: part/dotgraphview.cpp:463
 #, no-c-format, kde-format
 msgid "Zoom out by 10% from the currently viewed graph"
 msgstr "वर्तमानकाले दृष्टस्य आलेखात् १०% जूम आउट् कुर्वन्तु"
 
-#: part/dotgraphview.cpp:477
+#: part/dotgraphview.cpp:466
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable Bird's-Eye View"
 msgstr "पक्षि-नेत्र-दृश्यं सक्षमं कुर्वन्तु"
 
-#: part/dotgraphview.cpp:478
+#: part/dotgraphview.cpp:467
 #, kde-format
 msgid "Enables or disables the Bird's-eye View"
 msgstr "Bird's-eye View इत्येतत् सक्षमं निष्क्रियं वा करोति"
 
-#: part/dotgraphview.cpp:484
+#: part/dotgraphview.cpp:473
 #, kde-format
 msgctxt "@title:menu"
 msgid "Bird's-Eye View Position"
 msgstr "पक्षि-नेत्र-दृष्टि-स्थानम्"
 
-#: part/dotgraphview.cpp:485
+#: part/dotgraphview.cpp:474
 #, kde-format
 msgid "Allows the Bird's-eye View to be setup."
 msgstr "Bird's-eye View इत्यस्य सेटअपं कर्तुं अनुमतिं ददाति ।"
 
-#: part/dotgraphview.cpp:487
+#: part/dotgraphview.cpp:476
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Top Left"
 msgstr "उपरि वामभागे"
 
-#: part/dotgraphview.cpp:488
+#: part/dotgraphview.cpp:477
 #, kde-format
 msgid "Puts the Bird's-eye View in the top-left corner."
 msgstr "Bird's-eye View इत्येतत् उपरि-वामकोणे स्थापयति ।"
 
-#: part/dotgraphview.cpp:493
+#: part/dotgraphview.cpp:482
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Top Right"
 msgstr "उपरि दक्षिणतः"
 
-#: part/dotgraphview.cpp:494
+#: part/dotgraphview.cpp:483
 #, kde-format
 msgid "Puts the Bird's-eye View in the top-right corner."
 msgstr "Bird's-eye View इत्येतत् उपरि-दक्षिणकोणे स्थापयति ।"
 
-#: part/dotgraphview.cpp:499
+#: part/dotgraphview.cpp:488
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Bottom Left"
 msgstr "अधः वामभागे"
 
-#: part/dotgraphview.cpp:500
+#: part/dotgraphview.cpp:489
 #, kde-format
 msgid "Puts the Bird's-eye View in the bottom-left corner."
 msgstr "Bird's-eye View इत्येतत् अधः वामकोणे स्थापयति ।"
 
-#: part/dotgraphview.cpp:505
+#: part/dotgraphview.cpp:494
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Bottom Right"
 msgstr "अधः दक्षिणतः"
 
-#: part/dotgraphview.cpp:506
+#: part/dotgraphview.cpp:495
 #, kde-format
 msgid "Puts the Bird's-eye View in the bottom-right corner."
 msgstr "Bird's-eye View इत्येतत् अधः-दक्षिणकोणे स्थापयति ।"
 
-#: part/dotgraphview.cpp:511
+#: part/dotgraphview.cpp:500
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Automatic"
 msgstr "स्वतः"
 
-#: part/dotgraphview.cpp:512
+#: part/dotgraphview.cpp:501
 #, kde-format
 msgid ""
 "Let KGraphViewer automatically choose the position of the Bird's-eye View."
 msgstr "KGraphViewer स्वयमेव Bird's-eye View इत्यस्य स्थानं चिनोतु ।"
 
-#: part/dotgraphview.cpp:557
+#: part/dotgraphview.cpp:546
 #, kde-format
 msgctxt "@title:menu"
 msgid "Layout"
 msgstr "प्रारूपं"
 
-#: part/dotgraphview.cpp:560
+#: part/dotgraphview.cpp:549
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Specify Layout Command…"
 msgstr "लेआउट् आदेशं निर्दिशन्तु…"
 
-#: part/dotgraphview.cpp:562
+#: part/dotgraphview.cpp:551
 #, kde-format
 msgid ""
 "Specify yourself the layout command to use. Given a dot file, it should "
@@ -623,13 +605,13 @@ msgstr ""
 "उपयोक्तुं लेआउट् आदेशं स्वयमेव निर्दिशन्तु । dot file दत्तं चेत्, तस्य मानकनिर्गमस्य उपरि xdot "
 "सञ्चिकां उत्पादयेत् ।"
 
-#: part/dotgraphview.cpp:564
+#: part/dotgraphview.cpp:553
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reset Layout Command to Default"
 msgstr "Layout Command इत्येतत् Default इत्यत्र पुनः सेट् कुर्वन्तु"
 
-#: part/dotgraphview.cpp:566
+#: part/dotgraphview.cpp:555
 #, kde-format
 msgid ""
 "Resets the layout command to use to the default depending on the graph type "
@@ -638,22 +620,22 @@ msgstr ""
 "ग्राफ् प्रकारस्य (निर्देशितं वा न वा) आधारेण उपयोक्तुं लेआउट् आदेशं पूर्वनिर्धारितरूपेण पुनः सेट् "
 "करोति ।"
 
-#: part/dotgraphview.cpp:600
+#: part/dotgraphview.cpp:589
 #, kde-format
 msgid "Select file"
 msgstr "सञ्चिकां चिनोतु"
 
-#: part/dotgraphview.cpp:614
+#: part/dotgraphview.cpp:603
 #, kde-format
 msgid "Graph SVG Generated by KGraphViewer"
 msgstr "Graph SVG KGraphViewer द्वारा उत्पन्नम्"
 
-#: part/dotgraphview.cpp:615
+#: part/dotgraphview.cpp:604
 #, kde-format
 msgid "Graph SVG Generated by KGraphViewer."
 msgstr "Graph SVG KGraphViewer द्वारा उत्पन्नम् ।"
 
-#: part/dotgraphview.cpp:662
+#: part/dotgraphview.cpp:651
 #, kde-format
 msgid ""
 "<h1>Graphviz DOT format graph visualization</h1><p>If the graph is larger "
@@ -684,29 +666,29 @@ msgstr ""
 "li><li> मुद्रणविकल्पान् अन्वेष्टुं <tt>Print पूर्वावलोकनं</tt> अथवा <tt>Page setup</tt> "
 "बटन् प्रयतस्व ।</li></ul>"
 
-#: part/dotgraphview.cpp:817
+#: part/dotgraphview.cpp:806
 #, kde-format
 msgid "no graph loaded"
 msgstr "न आलेखः भारितः"
 
-#: part/dotgraphview.cpp:933 part/dotgraphview.cpp:954
-#: part/dotgraphview.cpp:1001
+#: part/dotgraphview.cpp:922 part/dotgraphview.cpp:943
+#: part/dotgraphview.cpp:990
 #, fuzzy, kde-format
 #| msgid "graph %1 is getting loaded..."
 msgid "graph %1 is getting loaded…"
 msgstr "graph %1 लोड् भवति..."
 
-#: part/dotgraphview.cpp:941
+#: part/dotgraphview.cpp:930
 #, kde-format
 msgid "error parsing file %1"
 msgstr "त्रुटिः विश्लेषणं सञ्चिका %1"
 
-#: part/dotgraphview.cpp:1646
+#: part/dotgraphview.cpp:1635
 #, kde-format
 msgid "Reload Confirmation"
 msgstr "पुनः लोड् पुष्टिः"
 
-#: part/dotgraphview.cpp:1646
+#: part/dotgraphview.cpp:1635
 #, kde-format
 msgid ""
 "The file %1 has been modified on disk.\n"
@@ -715,12 +697,12 @@ msgstr ""
 "%1 इति सञ्चिका डिस्कमध्ये परिवर्तिता अस्ति ।\n"
 "किं भवन्तः पुनः लोड् कर्तुम् इच्छन्ति ?"
 
-#: part/dotgraphview.cpp:1732
+#: part/dotgraphview.cpp:1721
 #, kde-format
 msgid "Layout Command"
 msgstr "लेआउट् आदेशः"
 
-#: part/dotgraphview.cpp:1733
+#: part/dotgraphview.cpp:1722
 #, kde-format
 msgid ""
 "Specify here the command that will be used to layout the graph.\n"
@@ -729,7 +711,7 @@ msgstr ""
 "अत्र यत् आदेशं ग्राफस्य विन्यासार्थं उपयुज्यते तत् निर्दिशन्तु ।\n"
 "आदेशः stdout इत्यत्र स्वस्य परिणामान् xdot प्रारूपेण लिखितुं MUST ।"
 
-#: part/dotgraphview.cpp:2182
+#: part/dotgraphview.cpp:2171
 #, kde-format
 msgid "Failed to open %1"
 msgstr "%1 उद्घाटयितुं असफलम्"
@@ -1011,6 +993,7 @@ msgstr "पृष्ठं %1"
 #: part/simpleprintingpagesetup.cpp:85
 #, fuzzy, kde-format
 #| msgid "Print Preview"
+msgctxt "@action:button Open print preview dialog"
 msgid "Print Preview…"
 msgstr "मुद्रण पूर्वावलोकनम्"
 
@@ -1255,6 +1238,20 @@ msgstr "&पृच्छतु"
 #, kde-format
 msgid "Reopen previously opened files"
 msgstr "पूर्वं उद्घाटितानि सञ्चिकाः पुनः उद्घाटयन्तु"
+
+#~ msgctxt "@title:menu"
+#~ msgid "Export Graph"
+#~ msgstr "निर्यात आलेख"
+
+#~ msgid "Allows the graph to be exported in another format."
+#~ msgstr "अन्यस्मिन् प्रारूपे आलेखस्य निर्यातं कर्तुं शक्नोति ।"
+
+#~ msgid ""
+#~ "Use the Export Graph menu to export the graph in another format. There is "
+#~ "currently only one export format supported: as a PNG image."
+#~ msgstr ""
+#~ "अन्यस्मिन् प्रारूपेण ग्राफ् निर्यातयितुं Export Graph मेन्यू इत्यस्य उपयोगं कुर्वन्तु । सम्प्रति "
+#~ "केवलं एकं निर्यातस्वरूपं समर्थितम् अस्ति: PNG प्रतिबिम्बरूपेण ।"
 
 #~ msgid "Print Preview..."
 #~ msgstr "मुद्रण पूर्वावलोकन..."

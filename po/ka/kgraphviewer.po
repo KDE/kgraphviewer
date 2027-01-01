@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgraphviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:55+0000\n"
+"POT-Creation-Date: 2027-01-01 00:58+0000\n"
 "PO-Revision-Date: 2025-06-29 04:13+0200\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -488,120 +488,102 @@ msgstr ""
 "dot ბრძანებისთვის <tt>G</tt> პარამეტრის ხელით მისათითებლად აკრიფეთ: <tt>dot -"
 "Gname=MyGraphName -Txdot </tt>"
 
-#: part/dotgraphview.cpp:453
-#, kde-format
-msgctxt "@title:menu"
-msgid "Export Graph"
-msgstr "გრაფიკის გატანა"
-
-#: part/dotgraphview.cpp:454
-#, kde-format
-msgid "Allows the graph to be exported in another format."
-msgstr "საშუალებას გაძლევთ, გრაფიკი სხვა ფორმატში გაიტანოთ."
-
-#: part/dotgraphview.cpp:456
-#, kde-format
-msgid ""
-"Use the Export Graph menu to export the graph in another format. There is "
-"currently only one export format supported: as a PNG image."
-msgstr ""
-"გამოიყენეთ გრაფიკის გატანა მენიუში, რომ გრაფიკი სხვა ფორმატში გაიტანოთ. "
-"ამჟამად, მხოლოდ, ერთი გატანის ფორმატია მხარდაჭერილი: როგორც PNG გამოსახულება."
-
-#: part/dotgraphview.cpp:459
-#, kde-format
+#: part/dotgraphview.cpp:452
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "As Image…"
 msgctxt "@action:inmenu"
-msgid "As Image…"
+msgid "Export As Image…"
 msgstr "როგორც გამოსახულება…"
 
-#: part/dotgraphview.cpp:460
+#: part/dotgraphview.cpp:453
 #, kde-format
 msgid "Export the graph to an image file."
 msgstr "გრაფიკის გამოსახულების ფაილში გატანა."
 
-#: part/dotgraphview.cpp:470
+#: part/dotgraphview.cpp:459
 #, no-c-format, kde-format
 msgid "Zoom in by 10% on the currently viewed graph"
 msgstr "ამჟამად გახსნილი გრაფიკის 10%-ით გადიდება"
 
-#: part/dotgraphview.cpp:474
+#: part/dotgraphview.cpp:463
 #, no-c-format, kde-format
 msgid "Zoom out by 10% from the currently viewed graph"
 msgstr "ამჟამად გახსნილი გრაფიკის 10%-ით დაპატარავება"
 
-#: part/dotgraphview.cpp:477
+#: part/dotgraphview.cpp:466
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable Bird's-Eye View"
 msgstr "გადახედვის ხედის ჩართვა"
 
-#: part/dotgraphview.cpp:478
+#: part/dotgraphview.cpp:467
 #, kde-format
 msgid "Enables or disables the Bird's-eye View"
 msgstr "გადახედვის ხედის ჩართვა/გამორთვა"
 
-#: part/dotgraphview.cpp:484
+#: part/dotgraphview.cpp:473
 #, kde-format
 msgctxt "@title:menu"
 msgid "Bird's-Eye View Position"
 msgstr "გადახედვის ხედის მდებარეობა"
 
-#: part/dotgraphview.cpp:485
+#: part/dotgraphview.cpp:474
 #, kde-format
 msgid "Allows the Bird's-eye View to be setup."
 msgstr "საერთოდ ხედის მორგების დაშვება."
 
-#: part/dotgraphview.cpp:487
+#: part/dotgraphview.cpp:476
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Top Left"
 msgstr "ზედა მარცხენა"
 
-#: part/dotgraphview.cpp:488
+#: part/dotgraphview.cpp:477
 #, kde-format
 msgid "Puts the Bird's-eye View in the top-left corner."
 msgstr "განათავსებს საერთო ხედს ზედა მარცხენა კუთხეში."
 
-#: part/dotgraphview.cpp:493
+#: part/dotgraphview.cpp:482
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Top Right"
 msgstr "ზედა მარჯვენა"
 
-#: part/dotgraphview.cpp:494
+#: part/dotgraphview.cpp:483
 #, kde-format
 msgid "Puts the Bird's-eye View in the top-right corner."
 msgstr "განათავსებს საერთო ხედს ზედა მარჯვენა კუთხეში."
 
-#: part/dotgraphview.cpp:499
+#: part/dotgraphview.cpp:488
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Bottom Left"
 msgstr "ქვედა მარცხენა"
 
-#: part/dotgraphview.cpp:500
+#: part/dotgraphview.cpp:489
 #, kde-format
 msgid "Puts the Bird's-eye View in the bottom-left corner."
 msgstr "განათავსებს საერთო ხედს ქვედა მარცხენა კუთხეში."
 
-#: part/dotgraphview.cpp:505
+#: part/dotgraphview.cpp:494
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Bottom Right"
 msgstr "ქვედა მარჯვენა"
 
-#: part/dotgraphview.cpp:506
+#: part/dotgraphview.cpp:495
 #, kde-format
 msgid "Puts the Bird's-eye View in the bottom-right corner."
 msgstr "განათავსებს საერთო ხედს ქვედა მარჯვენა კუთხეში."
 
-#: part/dotgraphview.cpp:511
+#: part/dotgraphview.cpp:500
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Automatic"
 msgstr "ავტომატური"
 
-#: part/dotgraphview.cpp:512
+#: part/dotgraphview.cpp:501
 #, kde-format
 msgid ""
 "Let KGraphViewer automatically choose the position of the Bird's-eye View."
@@ -609,19 +591,19 @@ msgstr ""
 "KGraphViewer-სთვის საერთო ხედის მდებარეობის ავტომატურად არჩევის უფლების "
 "მიცემა."
 
-#: part/dotgraphview.cpp:557
+#: part/dotgraphview.cpp:546
 #, kde-format
 msgctxt "@title:menu"
 msgid "Layout"
 msgstr "განლაგება"
 
-#: part/dotgraphview.cpp:560
+#: part/dotgraphview.cpp:549
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Specify Layout Command…"
 msgstr "მიუთითეთ განლაგების ბრძანება…"
 
-#: part/dotgraphview.cpp:562
+#: part/dotgraphview.cpp:551
 #, kde-format
 msgid ""
 "Specify yourself the layout command to use. Given a dot file, it should "
@@ -630,13 +612,13 @@ msgstr ""
 "მიუთითეთ თქვენი განლაგების ბრძანება. გადაეცემა dot ფაილი და მან სტანდარტულ "
 "გამოტანაზე xdot ფაილი უნდა გამოიტანოს."
 
-#: part/dotgraphview.cpp:564
+#: part/dotgraphview.cpp:553
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reset Layout Command to Default"
 msgstr "განლაგების ბრძანების ნაგულისხმევზე ჩამოყრა"
 
-#: part/dotgraphview.cpp:566
+#: part/dotgraphview.cpp:555
 #, kde-format
 msgid ""
 "Resets the layout command to use to the default depending on the graph type "
@@ -645,22 +627,22 @@ msgstr ""
 "ჩამოყრის განლაგების ბრძანებას ნაგულისხმევზე გრაფიკის ტიპზე დამოკიდებულებით "
 "(მიმართულია, თუ არა)."
 
-#: part/dotgraphview.cpp:600
+#: part/dotgraphview.cpp:589
 #, kde-format
 msgid "Select file"
 msgstr "აირჩიეთ ფაილი"
 
-#: part/dotgraphview.cpp:614
+#: part/dotgraphview.cpp:603
 #, kde-format
 msgid "Graph SVG Generated by KGraphViewer"
 msgstr "KGraphViewer-ის მიერ გენერირებული SVG გრაფიკები"
 
-#: part/dotgraphview.cpp:615
+#: part/dotgraphview.cpp:604
 #, kde-format
 msgid "Graph SVG Generated by KGraphViewer."
 msgstr "KGraphViewer-ის მიერ გენერირებული SVG გრაფიკები."
 
-#: part/dotgraphview.cpp:662
+#: part/dotgraphview.cpp:651
 #, kde-format
 msgid ""
 "<h1>Graphviz DOT format graph visualization</h1><p>If the graph is larger "
@@ -694,28 +676,28 @@ msgstr ""
 "სხვა შესაძლებლობებისთვის.</li><li>სცადეთ <tt>ბეჭდვის მინიატურის</tt> ან "
 "<tt>გვერდის მორგების</tt> ღილაკები, რომ ბეჭდვის ვარიანტები იხილოთ.</li></ul>"
 
-#: part/dotgraphview.cpp:817
+#: part/dotgraphview.cpp:806
 #, kde-format
 msgid "no graph loaded"
 msgstr "გრაფიკი არ ჩატვირთულა"
 
-#: part/dotgraphview.cpp:933 part/dotgraphview.cpp:954
-#: part/dotgraphview.cpp:1001
+#: part/dotgraphview.cpp:922 part/dotgraphview.cpp:943
+#: part/dotgraphview.cpp:990
 #, kde-format
 msgid "graph %1 is getting loaded…"
 msgstr "მიმდინარეობს გრაფიკის (%1) ჩატვირთვა…"
 
-#: part/dotgraphview.cpp:941
+#: part/dotgraphview.cpp:930
 #, kde-format
 msgid "error parsing file %1"
 msgstr "%1-ის დამუშავების შეცდომა"
 
-#: part/dotgraphview.cpp:1646
+#: part/dotgraphview.cpp:1635
 #, kde-format
 msgid "Reload Confirmation"
 msgstr "გადატვირთვის დადასტურება"
 
-#: part/dotgraphview.cpp:1646
+#: part/dotgraphview.cpp:1635
 #, kde-format
 msgid ""
 "The file %1 has been modified on disk.\n"
@@ -724,12 +706,12 @@ msgstr ""
 "ფაილი %1 დისკზე შეიცვალა.\n"
 "გნებავთ, თავიდან ჩატვირთოთ ის?"
 
-#: part/dotgraphview.cpp:1732
+#: part/dotgraphview.cpp:1721
 #, kde-format
 msgid "Layout Command"
 msgstr "განლაგების ბრძანება"
 
-#: part/dotgraphview.cpp:1733
+#: part/dotgraphview.cpp:1722
 #, kde-format
 msgid ""
 "Specify here the command that will be used to layout the graph.\n"
@@ -738,7 +720,7 @@ msgstr ""
 "აქ შეიყვანეთ ბრძანება, რომელიც გრაფიკის განლაგებისთვის იქნება გამოყენებული.\n"
 "ბრძანებამ *უნდა* გამოიტანოს შედეგები stdout-ზე, xdot ფორმატში."
 
-#: part/dotgraphview.cpp:2182
+#: part/dotgraphview.cpp:2171
 #, kde-format
 msgid "Failed to open %1"
 msgstr "%1-ის გახსნის შეცდომა"
@@ -1020,7 +1002,9 @@ msgid "Page %1"
 msgstr "გვერდი %1"
 
 #: part/simpleprintingpagesetup.cpp:85
-#, kde-format
+#, fuzzy, kde-format
+#| msgid "Print Preview…"
+msgctxt "@action:button Open print preview dialog"
 msgid "Print Preview…"
 msgstr "ბეჭდვის მინიატურა…"
 
@@ -1264,6 +1248,21 @@ msgstr "&მკითხე"
 #, kde-format
 msgid "Reopen previously opened files"
 msgstr "უკვე გახსნილი ფაილის თავიდან გახსნა"
+
+#~ msgctxt "@title:menu"
+#~ msgid "Export Graph"
+#~ msgstr "გრაფიკის გატანა"
+
+#~ msgid "Allows the graph to be exported in another format."
+#~ msgstr "საშუალებას გაძლევთ, გრაფიკი სხვა ფორმატში გაიტანოთ."
+
+#~ msgid ""
+#~ "Use the Export Graph menu to export the graph in another format. There is "
+#~ "currently only one export format supported: as a PNG image."
+#~ msgstr ""
+#~ "გამოიყენეთ გრაფიკის გატანა მენიუში, რომ გრაფიკი სხვა ფორმატში გაიტანოთ. "
+#~ "ამჟამად, მხოლოდ, ერთი გატანის ფორმატია მხარდაჭერილი: როგორც PNG "
+#~ "გამოსახულება."
 
 #~ msgid "Print Preview..."
 #~ msgstr "დასაბეჭდის გადახედვა..."

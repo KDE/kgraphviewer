@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgraphviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:55+0000\n"
+"POT-Creation-Date: 2027-01-01 00:58+0000\n"
 "PO-Revision-Date: 2024-09-20 09:12+0300\n"
 "Last-Translator: Antonis Geralis <capoiosct@gmail.com>\n"
 "Language-Team: Greek <kde-i18n-el@kde.org>\n"
@@ -498,140 +498,122 @@ msgstr ""
 "παράδειγμα, για το χειροκίνητο καθορισμό της επιλογής <tt>G</tt> στην εντολή "
 "dot, πληκτρολογήστε: <tt>dot -Gname=MyGraphName -Txdot </tt>"
 
-#: part/dotgraphview.cpp:453
-#, kde-format
-msgctxt "@title:menu"
-msgid "Export Graph"
-msgstr "Εξαγωγή γράφου"
-
-#: part/dotgraphview.cpp:454
-#, kde-format
-msgid "Allows the graph to be exported in another format."
-msgstr "Επιτρέπει την εξαγωγή του γράφου σε άλλη μορφή."
-
-#: part/dotgraphview.cpp:456
-#, kde-format
-msgid ""
-"Use the Export Graph menu to export the graph in another format. There is "
-"currently only one export format supported: as a PNG image."
-msgstr ""
-"Χρησιμοποιήστε το μενού εξαγωγής γράφου για τη μετατροπή του σε άλλη μορφή. "
-"Αυτή τη στιγμή υπάρχει υποστήριξη μόνο για τη μορφή: ως εικόνα PNG."
-
-#: part/dotgraphview.cpp:459
-#, kde-format
+#: part/dotgraphview.cpp:452
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "As Image…"
 msgctxt "@action:inmenu"
-msgid "As Image…"
+msgid "Export As Image…"
 msgstr "Ως εικόνα…"
 
-#: part/dotgraphview.cpp:460
+#: part/dotgraphview.cpp:453
 #, kde-format
 msgid "Export the graph to an image file."
 msgstr "Εξαγωγή γράφου σε αρχείο εικόνας."
 
-#: part/dotgraphview.cpp:470
+#: part/dotgraphview.cpp:459
 #, no-c-format, kde-format
 msgid "Zoom in by 10% on the currently viewed graph"
 msgstr "Μεγέθυνση κατά 10% στον τρέχοντα προβαλλόμενο γράφο"
 
-#: part/dotgraphview.cpp:474
+#: part/dotgraphview.cpp:463
 #, no-c-format, kde-format
 msgid "Zoom out by 10% from the currently viewed graph"
 msgstr "Σμίκρυνση κατά 10% στον τρέχοντα προβαλλόμενο γράφο"
 
-#: part/dotgraphview.cpp:477
+#: part/dotgraphview.cpp:466
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable Bird's-Eye View"
 msgstr "Ενεργοποίηση πανοραμικής προβολής"
 
-#: part/dotgraphview.cpp:478
+#: part/dotgraphview.cpp:467
 #, kde-format
 msgid "Enables or disables the Bird's-eye View"
 msgstr "Ενεργοποίηση ή απενεργοποίηση της πανοραμικής προβολής"
 
-#: part/dotgraphview.cpp:484
+#: part/dotgraphview.cpp:473
 #, fuzzy, kde-format
 #| msgid "Birds-eye View"
 msgctxt "@title:menu"
 msgid "Bird's-Eye View Position"
 msgstr "Πανοραμική προβολή"
 
-#: part/dotgraphview.cpp:485
+#: part/dotgraphview.cpp:474
 #, kde-format
 msgid "Allows the Bird's-eye View to be setup."
 msgstr "Ρύθμιση της πανοραμικής προβολής."
 
-#: part/dotgraphview.cpp:487
+#: part/dotgraphview.cpp:476
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Top Left"
 msgstr "Πάνω αριστερά"
 
-#: part/dotgraphview.cpp:488
+#: part/dotgraphview.cpp:477
 #, kde-format
 msgid "Puts the Bird's-eye View in the top-left corner."
 msgstr "Τοποθέτηση της πανοραμικής προβολής στην πάνω αριστερή γωνία."
 
-#: part/dotgraphview.cpp:493
+#: part/dotgraphview.cpp:482
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Top Right"
 msgstr "Πάνω δεξιά"
 
-#: part/dotgraphview.cpp:494
+#: part/dotgraphview.cpp:483
 #, kde-format
 msgid "Puts the Bird's-eye View in the top-right corner."
 msgstr "Τοποθέτηση της πανοραμικής προβολής στην πάνω δεξιά γωνία."
 
-#: part/dotgraphview.cpp:499
+#: part/dotgraphview.cpp:488
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Bottom Left"
 msgstr "Κάτω αριστερά"
 
-#: part/dotgraphview.cpp:500
+#: part/dotgraphview.cpp:489
 #, kde-format
 msgid "Puts the Bird's-eye View in the bottom-left corner."
 msgstr "Τοποθέτηση της πανοραμικής προβολής στην κάτω αριστερή γωνία."
 
-#: part/dotgraphview.cpp:505
+#: part/dotgraphview.cpp:494
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Bottom Right"
 msgstr "Κάτω δεξιά"
 
-#: part/dotgraphview.cpp:506
+#: part/dotgraphview.cpp:495
 #, kde-format
 msgid "Puts the Bird's-eye View in the bottom-right corner."
 msgstr "Τοποθέτηση της πανοραμικής προβολής στην κάτω δεξιά γωνία."
 
-#: part/dotgraphview.cpp:511
+#: part/dotgraphview.cpp:500
 #, kde-format
 msgctxt "@item:inmenu bev position"
 msgid "Automatic"
 msgstr "Αυτόματο"
 
-#: part/dotgraphview.cpp:512
+#: part/dotgraphview.cpp:501
 #, kde-format
 msgid ""
 "Let KGraphViewer automatically choose the position of the Bird's-eye View."
 msgstr ""
 "Αυτόματη επιλογή από το KGraphViewer της θέσης της πανοραμικής προβολής."
 
-#: part/dotgraphview.cpp:557
+#: part/dotgraphview.cpp:546
 #, kde-format
 msgctxt "@title:menu"
 msgid "Layout"
 msgstr "Διάταξη"
 
-#: part/dotgraphview.cpp:560
+#: part/dotgraphview.cpp:549
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Specify Layout Command…"
 msgstr "Καθορίστε εντολή διάταξης…"
 
-#: part/dotgraphview.cpp:562
+#: part/dotgraphview.cpp:551
 #, kde-format
 msgid ""
 "Specify yourself the layout command to use. Given a dot file, it should "
@@ -639,13 +621,13 @@ msgid ""
 msgstr ""
 "Επιλέξτε την εντολή διάταξης που θα χρησιμοποιηθεί. Δίνοντας ένα αρχείο dot, θα πρέπει να παραχθεί ένα αρχείο xdot στην τυπική έξοδο."
 
-#: part/dotgraphview.cpp:564
+#: part/dotgraphview.cpp:553
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Reset Layout Command to Default"
 msgstr "Επαναφορά εντολής στην προκαθορισμένη τιμή"
 
-#: part/dotgraphview.cpp:566
+#: part/dotgraphview.cpp:555
 #, kde-format
 msgid ""
 "Resets the layout command to use to the default depending on the graph type "
@@ -654,22 +636,22 @@ msgstr ""
 "Επαναφορά της εντολής διάταξης στα προκαθορισμένα ανάλογα με τον τύπο γράφου "
 "(με κατεύθυνση ή όχι)."
 
-#: part/dotgraphview.cpp:600
+#: part/dotgraphview.cpp:589
 #, kde-format
 msgid "Select file"
 msgstr "Επιλογή αρχείου"
 
-#: part/dotgraphview.cpp:614
+#: part/dotgraphview.cpp:603
 #, kde-format
 msgid "Graph SVG Generated by KGraphViewer"
 msgstr "Εξαγωγή SVG γράφου από το KGraphViewer"
 
-#: part/dotgraphview.cpp:615
+#: part/dotgraphview.cpp:604
 #, kde-format
 msgid "Graph SVG Generated by KGraphViewer."
 msgstr "Εξαγωγή SVG γράφου από το KGraphViewer."
 
-#: part/dotgraphview.cpp:662
+#: part/dotgraphview.cpp:651
 #, kde-format
 msgid ""
 "<h1>Graphviz DOT format graph visualization</h1><p>If the graph is larger "
@@ -705,29 +687,29 @@ msgstr ""
 "άλλες δυνατότητες.</li><li>Δοκιμάστε την<tt>Προεπισκόπηση εκτύπωσης</tt> ή "
 "τη <tt>Ρύθμιση σελίδας</tt> για τις διαθέσιμες επιλογές εκτύπωσης.</li></ul>"
 
-#: part/dotgraphview.cpp:817
+#: part/dotgraphview.cpp:806
 #, kde-format
 msgid "no graph loaded"
 msgstr "Δεν φορτώθηκε γράφος"
 
-#: part/dotgraphview.cpp:933 part/dotgraphview.cpp:954
-#: part/dotgraphview.cpp:1001
+#: part/dotgraphview.cpp:922 part/dotgraphview.cpp:943
+#: part/dotgraphview.cpp:990
 #, fuzzy, kde-format
 #| msgid "graph %1 is getting loaded..."
 msgid "graph %1 is getting loaded…"
 msgstr "Ο γράφος %1 φορτώνεται..."
 
-#: part/dotgraphview.cpp:941
+#: part/dotgraphview.cpp:930
 #, kde-format
 msgid "error parsing file %1"
 msgstr "σφάλμα κατά την ανάλυση του αρχείου %1"
 
-#: part/dotgraphview.cpp:1646
+#: part/dotgraphview.cpp:1635
 #, kde-format
 msgid "Reload Confirmation"
 msgstr "Επιβεβαίωση επαναφόρτωσης"
 
-#: part/dotgraphview.cpp:1646
+#: part/dotgraphview.cpp:1635
 #, kde-format
 msgid ""
 "The file %1 has been modified on disk.\n"
@@ -736,12 +718,12 @@ msgstr ""
 "Το αρχείο %1 έχει τροποποιηθεί στο δίσκο.\n"
 "Επιθυμείτε την επαναφόρτωση του;"
 
-#: part/dotgraphview.cpp:1732
+#: part/dotgraphview.cpp:1721
 #, kde-format
 msgid "Layout Command"
 msgstr "Εντολή διάταξης"
 
-#: part/dotgraphview.cpp:1733
+#: part/dotgraphview.cpp:1722
 #, kde-format
 msgid ""
 "Specify here the command that will be used to layout the graph.\n"
@@ -750,7 +732,7 @@ msgstr ""
 "Καθορίστε εδώ την εντολή διάταξης του γράφου.\n"
 "Η εντολή θα πρέπει να γράφει τα αποτελέσματά της στο stdout σε μορφή xdot."
 
-#: part/dotgraphview.cpp:2182
+#: part/dotgraphview.cpp:2171
 #, kde-format
 msgid "Failed to open %1"
 msgstr "Αποτυχία ανοίγματος %1"
@@ -1036,6 +1018,7 @@ msgstr "Σελίδα %1"
 #: part/simpleprintingpagesetup.cpp:85
 #, fuzzy, kde-format
 #| msgid "Print Preview"
+msgctxt "@action:button Open print preview dialog"
 msgid "Print Preview…"
 msgstr "Προεπισκόπηση εκτύπωσης"
 
@@ -1280,6 +1263,20 @@ msgstr "&Ερώτηση"
 #, kde-format
 msgid "Reopen previously opened files"
 msgstr "Άνοιγμα προηγούμενων ανοιχτών αρχείων"
+
+#~ msgctxt "@title:menu"
+#~ msgid "Export Graph"
+#~ msgstr "Εξαγωγή γράφου"
+
+#~ msgid "Allows the graph to be exported in another format."
+#~ msgstr "Επιτρέπει την εξαγωγή του γράφου σε άλλη μορφή."
+
+#~ msgid ""
+#~ "Use the Export Graph menu to export the graph in another format. There is "
+#~ "currently only one export format supported: as a PNG image."
+#~ msgstr ""
+#~ "Χρησιμοποιήστε το μενού εξαγωγής γράφου για τη μετατροπή του σε άλλη "
+#~ "μορφή. Αυτή τη στιγμή υπάρχει υποστήριξη μόνο για τη μορφή: ως εικόνα PNG."
 
 #~ msgid "Print Preview..."
 #~ msgstr "Προεπισκόπηση εκτύπωσης..."

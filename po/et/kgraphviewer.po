@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgraphviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:55+0000\n"
+"POT-Creation-Date: 2027-01-01 00:58+0000\n"
 "PO-Revision-Date: 2019-12-20 22:09+0200\n"
 "Last-Translator: Marek Laane <qiilaq69@gmail.com>\n"
 "Language-Team: Estonian <kde-et@lists.linux.ee>\n"
@@ -490,149 +490,128 @@ msgstr ""
 "standardväljundis xdot-vormingus graafi. Näiteks dot-käsule käsitsi võtme "
 "<tt>G</tt> määramiseks kirjuta: <tt>dot -Gname=MinuGraafiNimi -Txdot </tt>"
 
-#: part/dotgraphview.cpp:453
-#, fuzzy, kde-format
-#| msgid "Export Graph"
-msgctxt "@title:menu"
-msgid "Export Graph"
-msgstr "Graafi eksport"
-
-#: part/dotgraphview.cpp:454
-#, kde-format
-msgid "Allows the graph to be exported in another format."
-msgstr "Võimaldab eksportida graafi mõnda muusse vormingusse."
-
-#: part/dotgraphview.cpp:456
-#, kde-format
-msgid ""
-"Use the Export Graph menu to export the graph in another format. There is "
-"currently only one export format supported: as a PNG image."
-msgstr ""
-"Graafi eksportimise menüü abil saab graafi eksportida mõnda muusse "
-"vormingusse. Praegu on toetatud ainult üks ekspordivorming: PNG-pilt."
-
-#: part/dotgraphview.cpp:459
+#: part/dotgraphview.cpp:452
 #, fuzzy, kde-format
 #| msgid "As Image..."
 msgctxt "@action:inmenu"
-msgid "As Image…"
+msgid "Export As Image…"
 msgstr "Pildina..."
 
-#: part/dotgraphview.cpp:460
+#: part/dotgraphview.cpp:453
 #, kde-format
 msgid "Export the graph to an image file."
 msgstr "Graafi eksport pildifailina."
 
-#: part/dotgraphview.cpp:470
+#: part/dotgraphview.cpp:459
 #, no-c-format, kde-format
 msgid "Zoom in by 10% on the currently viewed graph"
 msgstr "Aktiivse graafi suurendamine 10% võrra"
 
-#: part/dotgraphview.cpp:474
+#: part/dotgraphview.cpp:463
 #, no-c-format, kde-format
 msgid "Zoom out by 10% from the currently viewed graph"
 msgstr "Aktiivse graafi vähendamine 10% võrra"
 
-#: part/dotgraphview.cpp:477
+#: part/dotgraphview.cpp:466
 #, fuzzy, kde-format
 #| msgid "Enable Bird's-eye View"
 msgctxt "@option:check"
 msgid "Enable Bird's-Eye View"
 msgstr "Ülevaate lubamine"
 
-#: part/dotgraphview.cpp:478
+#: part/dotgraphview.cpp:467
 #, kde-format
 msgid "Enables or disables the Bird's-eye View"
 msgstr "Ülevaate lubamine või keelamine"
 
-#: part/dotgraphview.cpp:484
+#: part/dotgraphview.cpp:473
 #, fuzzy, kde-format
 #| msgid "Birds-eye View"
 msgctxt "@title:menu"
 msgid "Bird's-Eye View Position"
 msgstr "Ülevaade"
 
-#: part/dotgraphview.cpp:485
+#: part/dotgraphview.cpp:474
 #, kde-format
 msgid "Allows the Bird's-eye View to be setup."
 msgstr "Ülevaate seadistuste muutmine."
 
-#: part/dotgraphview.cpp:487
+#: part/dotgraphview.cpp:476
 #, fuzzy, kde-format
 #| msgid "Top Left"
 msgctxt "@item:inmenu bev position"
 msgid "Top Left"
 msgstr "Ülal vasakul"
 
-#: part/dotgraphview.cpp:488
+#: part/dotgraphview.cpp:477
 #, kde-format
 msgid "Puts the Bird's-eye View in the top-left corner."
 msgstr "Ülevaate asetamine ülemisse vasakusse nurka."
 
-#: part/dotgraphview.cpp:493
+#: part/dotgraphview.cpp:482
 #, fuzzy, kde-format
 #| msgid "Top Right"
 msgctxt "@item:inmenu bev position"
 msgid "Top Right"
 msgstr "Ülal paremal"
 
-#: part/dotgraphview.cpp:494
+#: part/dotgraphview.cpp:483
 #, kde-format
 msgid "Puts the Bird's-eye View in the top-right corner."
 msgstr "Ülevaate asetamine ülemisse paremasse nurka."
 
-#: part/dotgraphview.cpp:499
+#: part/dotgraphview.cpp:488
 #, fuzzy, kde-format
 #| msgid "Bottom Left"
 msgctxt "@item:inmenu bev position"
 msgid "Bottom Left"
 msgstr "All vasakul"
 
-#: part/dotgraphview.cpp:500
+#: part/dotgraphview.cpp:489
 #, kde-format
 msgid "Puts the Bird's-eye View in the bottom-left corner."
 msgstr "Ülevaate asetamine alumisse vasakusse nurka."
 
-#: part/dotgraphview.cpp:505
+#: part/dotgraphview.cpp:494
 #, fuzzy, kde-format
 #| msgid "Bottom Right"
 msgctxt "@item:inmenu bev position"
 msgid "Bottom Right"
 msgstr "All paremal"
 
-#: part/dotgraphview.cpp:506
+#: part/dotgraphview.cpp:495
 #, kde-format
 msgid "Puts the Bird's-eye View in the bottom-right corner."
 msgstr "Ülevaate asetamine alumisse paremasse nurka."
 
-#: part/dotgraphview.cpp:511
+#: part/dotgraphview.cpp:500
 #, fuzzy, kde-format
 #| msgid "Automatic"
 msgctxt "@item:inmenu bev position"
 msgid "Automatic"
 msgstr "Automaatne"
 
-#: part/dotgraphview.cpp:512
+#: part/dotgraphview.cpp:501
 #, kde-format
 msgid ""
 "Let KGraphViewer automatically choose the position of the Bird's-eye View."
 msgstr "KGraphViewer valib ülevaate asukoha automaatselt ise."
 
-#: part/dotgraphview.cpp:557
+#: part/dotgraphview.cpp:546
 #, fuzzy, kde-format
 #| msgid "Layout"
 msgctxt "@title:menu"
 msgid "Layout"
 msgstr "Esitus"
 
-#: part/dotgraphview.cpp:560
+#: part/dotgraphview.cpp:549
 #, fuzzy, kde-format
 #| msgid "Specify layout command"
 msgctxt "@action:inmenu"
 msgid "Specify Layout Command…"
 msgstr "Määra esituskäsk"
 
-#: part/dotgraphview.cpp:562
+#: part/dotgraphview.cpp:551
 #, kde-format
 msgid ""
 "Specify yourself the layout command to use. Given a dot file, it should "
@@ -641,36 +620,36 @@ msgstr ""
 "Siin saab määrata kasutatava paigutusprogrammi. Dot-faili puhul peaks "
 "standarväljundiks olema xdot-fail."
 
-#: part/dotgraphview.cpp:564
+#: part/dotgraphview.cpp:553
 #, fuzzy, kde-format
 #| msgid "Reset layout command to default"
 msgctxt "@action:inmenu"
 msgid "Reset Layout Command to Default"
 msgstr "Lähtesta esituskäsk"
 
-#: part/dotgraphview.cpp:566
+#: part/dotgraphview.cpp:555
 #, kde-format
 msgid ""
 "Resets the layout command to use to the default depending on the graph type "
 "(directed or not)."
 msgstr "Vaikimisi paigutuskäsu lähtestamine sõltuvalt graafi tüübist."
 
-#: part/dotgraphview.cpp:600
+#: part/dotgraphview.cpp:589
 #, kde-format
 msgid "Select file"
 msgstr "Faili valimine"
 
-#: part/dotgraphview.cpp:614
+#: part/dotgraphview.cpp:603
 #, kde-format
 msgid "Graph SVG Generated by KGraphViewer"
 msgstr "KGraphVieweri loodud graafi SVG"
 
-#: part/dotgraphview.cpp:615
+#: part/dotgraphview.cpp:604
 #, kde-format
 msgid "Graph SVG Generated by KGraphViewer."
 msgstr "KGraphVieweri loodud graafi SVG"
 
-#: part/dotgraphview.cpp:662
+#: part/dotgraphview.cpp:651
 #, kde-format
 msgid ""
 "<h1>Graphviz DOT format graph visualization</h1><p>If the graph is larger "
@@ -703,29 +682,29 @@ msgstr ""
 "eelvaatlus</tt> ja <tt>Lehekülje paigutus</tt> võimaldavad uurida trükkimise "
 "võimalusi.</li></ul>"
 
-#: part/dotgraphview.cpp:817
+#: part/dotgraphview.cpp:806
 #, kde-format
 msgid "no graph loaded"
 msgstr "graafi pole laaditud"
 
-#: part/dotgraphview.cpp:933 part/dotgraphview.cpp:954
-#: part/dotgraphview.cpp:1001
+#: part/dotgraphview.cpp:922 part/dotgraphview.cpp:943
+#: part/dotgraphview.cpp:990
 #, fuzzy, kde-format
 #| msgid "graph %1 is getting loaded..."
 msgid "graph %1 is getting loaded…"
 msgstr "laaditakse graaf %1..."
 
-#: part/dotgraphview.cpp:941
+#: part/dotgraphview.cpp:930
 #, kde-format
 msgid "error parsing file %1"
 msgstr "viga faili %1 parsimisel"
 
-#: part/dotgraphview.cpp:1646
+#: part/dotgraphview.cpp:1635
 #, kde-format
 msgid "Reload Confirmation"
 msgstr "Taaslaadimise kinnitus"
 
-#: part/dotgraphview.cpp:1646
+#: part/dotgraphview.cpp:1635
 #, kde-format
 msgid ""
 "The file %1 has been modified on disk.\n"
@@ -734,12 +713,12 @@ msgstr ""
 "Faili %1 on kettal muudetud.\n"
 "Kas laadida see uuesti?"
 
-#: part/dotgraphview.cpp:1732
+#: part/dotgraphview.cpp:1721
 #, kde-format
 msgid "Layout Command"
 msgstr "Esituskäsk"
 
-#: part/dotgraphview.cpp:1733
+#: part/dotgraphview.cpp:1722
 #, kde-format
 msgid ""
 "Specify here the command that will be used to layout the graph.\n"
@@ -748,7 +727,7 @@ msgstr ""
 "Määra siis käsk, mida kasutatakse graafi esitamiseks.\n"
 "Käsk PEAB kirjutama oma tulemused standardväljundisse xdot-vormingus."
 
-#: part/dotgraphview.cpp:2182
+#: part/dotgraphview.cpp:2171
 #, kde-format
 msgid "Failed to open %1"
 msgstr "%1 avamine nurjus"
@@ -1033,6 +1012,7 @@ msgstr "Lehekülg %1"
 #: part/simpleprintingpagesetup.cpp:85
 #, fuzzy, kde-format
 #| msgid "Print Preview"
+msgctxt "@action:button Open print preview dialog"
 msgid "Print Preview…"
 msgstr "Trükkimise eelvaatlus"
 
@@ -1279,6 +1259,22 @@ msgstr "Küsitaks&e"
 #, kde-format
 msgid "Reopen previously opened files"
 msgstr "Varem avatud failide taasavamine"
+
+#, fuzzy
+#~| msgid "Export Graph"
+#~ msgctxt "@title:menu"
+#~ msgid "Export Graph"
+#~ msgstr "Graafi eksport"
+
+#~ msgid "Allows the graph to be exported in another format."
+#~ msgstr "Võimaldab eksportida graafi mõnda muusse vormingusse."
+
+#~ msgid ""
+#~ "Use the Export Graph menu to export the graph in another format. There is "
+#~ "currently only one export format supported: as a PNG image."
+#~ msgstr ""
+#~ "Graafi eksportimise menüü abil saab graafi eksportida mõnda muusse "
+#~ "vormingusse. Praegu on toetatud ainult üks ekspordivorming: PNG-pilt."
 
 #~ msgid "Print Preview..."
 #~ msgstr "Trükkimise eelvaatlus ..."

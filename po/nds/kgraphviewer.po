@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgraphviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:55+0000\n"
+"POT-Creation-Date: 2027-01-01 00:58+0000\n"
 "PO-Revision-Date: 2014-06-05 16:39+0200\n"
 "Last-Translator: Sönke Dibbern <s_dibbern@web.de>\n"
 "Language-Team: Low Saxon <kde-i18n-nds@kde.org>\n"
@@ -513,149 +513,128 @@ msgstr ""
 "Optschoon <tt>G</tt> vun Hand na \"dot\" övergeven wullt, giff <tt>dot -"
 "Gname=MienDiagramm -Txdot </tt> in."
 
-#: part/dotgraphview.cpp:453
-#, fuzzy, kde-format
-#| msgid "Export Graph"
-msgctxt "@title:menu"
-msgid "Export Graph"
-msgstr "Diagramm exporteren"
-
-#: part/dotgraphview.cpp:454
-#, kde-format
-msgid "Allows the graph to be exported in another format."
-msgstr "Dor laat sik dat Diagramm mit na en anner Formaat exporteren."
-
-#: part/dotgraphview.cpp:456
-#, kde-format
-msgid ""
-"Use the Export Graph menu to export the graph in another format. There is "
-"currently only one export format supported: as a PNG image."
-msgstr ""
-"Mit dat Menü \"Diagramm exporteren\" kannst Du dat Diagramm na en anner "
-"Formaat exporteren. Opstunns warrt bloots een Formaat ünnerstütt: PNG."
-
-#: part/dotgraphview.cpp:459
+#: part/dotgraphview.cpp:452
 #, fuzzy, kde-format
 #| msgid "As Image..."
 msgctxt "@action:inmenu"
-msgid "As Image…"
+msgid "Export As Image…"
 msgstr "As Bild..."
 
-#: part/dotgraphview.cpp:460
+#: part/dotgraphview.cpp:453
 #, kde-format
 msgid "Export the graph to an image file."
 msgstr "Diagramm as Bilddatei exporteren"
 
-#: part/dotgraphview.cpp:470
+#: part/dotgraphview.cpp:459
 #, no-c-format, kde-format
 msgid "Zoom in by 10% on the currently viewed graph"
 msgstr "Dat opstunns wieste Diagramm 10% grötter maken"
 
-#: part/dotgraphview.cpp:474
+#: part/dotgraphview.cpp:463
 #, no-c-format, kde-format
 msgid "Zoom out by 10% from the currently viewed graph"
 msgstr "Dat opstunns wieste Diagramm 10% lütter maken"
 
-#: part/dotgraphview.cpp:477
+#: part/dotgraphview.cpp:466
 #, fuzzy, kde-format
 #| msgid "Enable Bird's-eye View"
 msgctxt "@option:check"
 msgid "Enable Bird's-Eye View"
 msgstr "Översicht anmaken"
 
-#: part/dotgraphview.cpp:478
+#: part/dotgraphview.cpp:467
 #, kde-format
 msgid "Enables or disables the Bird's-eye View"
 msgstr "Maakt de Översicht an oder ut."
 
-#: part/dotgraphview.cpp:484
+#: part/dotgraphview.cpp:473
 #, fuzzy, kde-format
 #| msgid "Birds-eye View"
 msgctxt "@title:menu"
 msgid "Bird's-Eye View Position"
 msgstr "Översicht"
 
-#: part/dotgraphview.cpp:485
+#: part/dotgraphview.cpp:474
 #, kde-format
 msgid "Allows the Bird's-eye View to be setup."
 msgstr "De Översicht inrichten"
 
-#: part/dotgraphview.cpp:487
+#: part/dotgraphview.cpp:476
 #, fuzzy, kde-format
 #| msgid "Top Left"
 msgctxt "@item:inmenu bev position"
 msgid "Top Left"
 msgstr "Baven links"
 
-#: part/dotgraphview.cpp:488
+#: part/dotgraphview.cpp:477
 #, kde-format
 msgid "Puts the Bird's-eye View in the top-left corner."
 msgstr "Sett de Översicht na't Huuk baven links."
 
-#: part/dotgraphview.cpp:493
+#: part/dotgraphview.cpp:482
 #, fuzzy, kde-format
 #| msgid "Top Right"
 msgctxt "@item:inmenu bev position"
 msgid "Top Right"
 msgstr "Baven rechts"
 
-#: part/dotgraphview.cpp:494
+#: part/dotgraphview.cpp:483
 #, kde-format
 msgid "Puts the Bird's-eye View in the top-right corner."
 msgstr "Sett de Översicht na't Huuk baven rechts."
 
-#: part/dotgraphview.cpp:499
+#: part/dotgraphview.cpp:488
 #, fuzzy, kde-format
 #| msgid "Bottom Left"
 msgctxt "@item:inmenu bev position"
 msgid "Bottom Left"
 msgstr "Nerrn links"
 
-#: part/dotgraphview.cpp:500
+#: part/dotgraphview.cpp:489
 #, kde-format
 msgid "Puts the Bird's-eye View in the bottom-left corner."
 msgstr "Sett de Översicht na't Huuk nerrn links."
 
-#: part/dotgraphview.cpp:505
+#: part/dotgraphview.cpp:494
 #, fuzzy, kde-format
 #| msgid "Bottom Right"
 msgctxt "@item:inmenu bev position"
 msgid "Bottom Right"
 msgstr "Nerrn rechts"
 
-#: part/dotgraphview.cpp:506
+#: part/dotgraphview.cpp:495
 #, kde-format
 msgid "Puts the Bird's-eye View in the bottom-right corner."
 msgstr "Sett de Översicht na't Huuk nerrn rechts."
 
-#: part/dotgraphview.cpp:511
+#: part/dotgraphview.cpp:500
 #, fuzzy, kde-format
 #| msgid "Automatic"
 msgctxt "@item:inmenu bev position"
 msgid "Automatic"
 msgstr "Automaatsch"
 
-#: part/dotgraphview.cpp:512
+#: part/dotgraphview.cpp:501
 #, kde-format
 msgid ""
 "Let KGraphViewer automatically choose the position of the Bird's-eye View."
 msgstr "KGraphViewer de Steed vun de Översicht automaatsch utsöken laten"
 
-#: part/dotgraphview.cpp:557
+#: part/dotgraphview.cpp:546
 #, fuzzy, kde-format
 #| msgid "Layout"
 msgctxt "@title:menu"
 msgid "Layout"
 msgstr "Dorstellen"
 
-#: part/dotgraphview.cpp:560
+#: part/dotgraphview.cpp:549
 #, fuzzy, kde-format
 #| msgid "Specify layout command"
 msgctxt "@action:inmenu"
 msgid "Specify Layout Command…"
 msgstr "Dorstellbefehl angeven"
 
-#: part/dotgraphview.cpp:562
+#: part/dotgraphview.cpp:551
 #, kde-format
 msgid ""
 "Specify yourself the layout command to use. Given a dot file, it should "
@@ -664,14 +643,14 @@ msgstr ""
 "Hier kannst Du den Dorstellbefehl angeven, den Du bruken wullt. Ut en DOT-"
 "Datei schull he op de Standardutgaav en XDOT-Datei maken."
 
-#: part/dotgraphview.cpp:564
+#: part/dotgraphview.cpp:553
 #, fuzzy, kde-format
 #| msgid "Reset layout command to default"
 msgctxt "@action:inmenu"
 msgid "Reset Layout Command to Default"
 msgstr "Dorstellbefehl op Standardweert torüchsetten"
 
-#: part/dotgraphview.cpp:566
+#: part/dotgraphview.cpp:555
 #, kde-format
 msgid ""
 "Resets the layout command to use to the default depending on the graph type "
@@ -680,22 +659,22 @@ msgstr ""
 "Den Dorstellbefehl op den Standardweert torüchsetten. Hangt vun dat Diagramm "
 "sien Typ af (richt oder nich)."
 
-#: part/dotgraphview.cpp:600
+#: part/dotgraphview.cpp:589
 #, kde-format
 msgid "Select file"
 msgstr ""
 
-#: part/dotgraphview.cpp:614
+#: part/dotgraphview.cpp:603
 #, kde-format
 msgid "Graph SVG Generated by KGraphViewer"
 msgstr "Diagramm-SVG vun KGraphViewer opstellt"
 
-#: part/dotgraphview.cpp:615
+#: part/dotgraphview.cpp:604
 #, kde-format
 msgid "Graph SVG Generated by KGraphViewer."
 msgstr "Diagramm-SVG vun KGraphViewer opstellt"
 
-#: part/dotgraphview.cpp:662
+#: part/dotgraphview.cpp:651
 #, fuzzy, kde-format
 #| msgid ""
 #| "<h1>GraphViz dot format graph visualization</h1><p>If the graph is larger "
@@ -744,29 +723,29 @@ msgstr ""
 "Knööp <tt>Druckvöransicht</tt> oder <tt>Siet inrichten</tt> bruukst.</li></"
 "ul>"
 
-#: part/dotgraphview.cpp:817
+#: part/dotgraphview.cpp:806
 #, kde-format
 msgid "no graph loaded"
 msgstr "Keen Diagramm laadt"
 
-#: part/dotgraphview.cpp:933 part/dotgraphview.cpp:954
-#: part/dotgraphview.cpp:1001
+#: part/dotgraphview.cpp:922 part/dotgraphview.cpp:943
+#: part/dotgraphview.cpp:990
 #, fuzzy, kde-format
 #| msgid "graph %1 is getting loaded..."
 msgid "graph %1 is getting loaded…"
 msgstr "Diagramm %1 warrt laadt..."
 
-#: part/dotgraphview.cpp:941
+#: part/dotgraphview.cpp:930
 #, kde-format
 msgid "error parsing file %1"
 msgstr "Fehler bi't Inlesen vun Datei \"%1\""
 
-#: part/dotgraphview.cpp:1646
+#: part/dotgraphview.cpp:1635
 #, kde-format
 msgid "Reload Confirmation"
 msgstr "Nieg Laden beglöven"
 
-#: part/dotgraphview.cpp:1646
+#: part/dotgraphview.cpp:1635
 #, kde-format
 msgid ""
 "The file %1 has been modified on disk.\n"
@@ -775,12 +754,12 @@ msgstr ""
 "De Datei \"%1\" wöör op de Fastplaat ännert.\n"
 "Wullt Du ehr nieg laden?"
 
-#: part/dotgraphview.cpp:1732
+#: part/dotgraphview.cpp:1721
 #, kde-format
 msgid "Layout Command"
 msgstr "Anornbefehl"
 
-#: part/dotgraphview.cpp:1733
+#: part/dotgraphview.cpp:1722
 #, kde-format
 msgid ""
 "Specify here the command that will be used to layout the graph.\n"
@@ -789,7 +768,7 @@ msgstr ""
 "Hier kannst Du den Befehl ingeven, mit den dat Diagramm anornt warrt.\n"
 "De Befehl mutt sien Resultaten in't \"xdot\"-Formaat na stdout utgeven."
 
-#: part/dotgraphview.cpp:2182
+#: part/dotgraphview.cpp:2171
 #, kde-format
 msgid "Failed to open %1"
 msgstr "„%1“ lett sik nich opmaken"
@@ -1076,6 +1055,7 @@ msgstr "Siet %1"
 #: part/simpleprintingpagesetup.cpp:85
 #, fuzzy, kde-format
 #| msgid "Print Preview"
+msgctxt "@action:button Open print preview dialog"
 msgid "Print Preview…"
 msgstr "Druckvöransicht"
 
@@ -1330,6 +1310,22 @@ msgstr ""
 #, kde-format
 msgid "Reopen previously opened files"
 msgstr "Vördem opmaakte Dateien wedder opmaken"
+
+#, fuzzy
+#~| msgid "Export Graph"
+#~ msgctxt "@title:menu"
+#~ msgid "Export Graph"
+#~ msgstr "Diagramm exporteren"
+
+#~ msgid "Allows the graph to be exported in another format."
+#~ msgstr "Dor laat sik dat Diagramm mit na en anner Formaat exporteren."
+
+#~ msgid ""
+#~ "Use the Export Graph menu to export the graph in another format. There is "
+#~ "currently only one export format supported: as a PNG image."
+#~ msgstr ""
+#~ "Mit dat Menü \"Diagramm exporteren\" kannst Du dat Diagramm na en anner "
+#~ "Formaat exporteren. Opstunns warrt bloots een Formaat ünnerstütt: PNG."
 
 #~ msgid "Print Preview..."
 #~ msgstr "Druckvöransicht..."

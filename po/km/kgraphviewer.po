@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kgraphviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-08 02:55+0000\n"
+"POT-Creation-Date: 2027-01-01 00:58+0000\n"
 "PO-Revision-Date: 2012-07-09 11:11+0700\n"
 "Last-Translator: Khoem Sokhem <khoemsokhem@khmeros.info>\n"
 "Language-Team: Khmer <support@khmeros.info>\n"
@@ -508,149 +508,128 @@ msgstr ""
 "ទ្រង់ទ្រាយ​​ xdot លើ​ទិន្នន័យ​ស្តង់ដារ​​របស់​វា​ ។ ឧទាហរណ៍ ដើម្បី​បញ្ជាក់​​​ជម្រើស​ <tt>G</tt> ដោយដៃ​​សម្រាប់​"
 "ពាក្យ​​បញ្ជា​ dot ​ វាយ​បញ្ចូល​ ៖ <tt>dot -Gname=MyGraphName -Txdot </tt>"
 
-#: part/dotgraphview.cpp:453
-#, fuzzy, kde-format
-#| msgid "Export Graph"
-msgctxt "@title:menu"
-msgid "Export Graph"
-msgstr "នាំ​ក្រាហ្វ​ចេញ​"
-
-#: part/dotgraphview.cpp:454
-#, kde-format
-msgid "Allows the graph to be exported in another format."
-msgstr "អនុញ្ញាត​ឲ្យ​ក្រាហ្វ​ត្រូវ​បាន​នាំ​ចេញ​ជា​ទ្រង់ទ្រាយ​​ផ្សេង​ទៀត​ ។​"
-
-#: part/dotgraphview.cpp:456
-#, kde-format
-msgid ""
-"Use the Export Graph menu to export the graph in another format. There is "
-"currently only one export format supported: as a PNG image."
-msgstr ""
-"ប្រើ​ម៉ឺនុយ​ក្រាហ្វ​នាំចេញ​ ដើម្បី​នាំចេញ​ក្រាហ្វជា​​ទ្រង់ទ្រាយ​ផ្សេង​ទៀត​ ។​ បច្ចុប្បន្ន​មាន​ទ្រង់ទ្រាយ​នាំចេញ​តែ​​មួយ​"
-"ប៉ុណ្ណោះ​ដែល​បាន​គាំទ្រ​ ៖ ជា​រូបភាព​ PNG ។"
-
-#: part/dotgraphview.cpp:459
+#: part/dotgraphview.cpp:452
 #, fuzzy, kde-format
 #| msgid "As Image..."
 msgctxt "@action:inmenu"
-msgid "As Image…"
+msgid "Export As Image…"
 msgstr "ជា​រូបភាព​..."
 
-#: part/dotgraphview.cpp:460
+#: part/dotgraphview.cpp:453
 #, kde-format
 msgid "Export the graph to an image file."
 msgstr "នាំចេញ​ក្រាហ្វ​​ទៅកាន់​ឯកសារ​រូបភាព ។​"
 
-#: part/dotgraphview.cpp:470
+#: part/dotgraphview.cpp:459
 #, no-c-format, kde-format
 msgid "Zoom in by 10% on the currently viewed graph"
 msgstr "ពង្រីក​ត្រឹម​​ 10% លើ​ក្រាហ្វ​ដែល​​មើល​​ឃើញ​បច្ចុប្បន្ន​"
 
-#: part/dotgraphview.cpp:474
+#: part/dotgraphview.cpp:463
 #, no-c-format, kde-format
 msgid "Zoom out by 10% from the currently viewed graph"
 msgstr "ប​ង្រួម​ត្រឹម​ 10% ពី​ក្រាហ្វ​ដែល​មើល​ឃើញ​បច្ចុប្បន្ន​"
 
-#: part/dotgraphview.cpp:477
+#: part/dotgraphview.cpp:466
 #, fuzzy, kde-format
 #| msgid "Enable Bird's-eye View"
 msgctxt "@option:check"
 msgid "Enable Bird's-Eye View"
 msgstr "បើក​ទិដ្ឋភាព​ភ្នែក​បក្សី"
 
-#: part/dotgraphview.cpp:478
+#: part/dotgraphview.cpp:467
 #, kde-format
 msgid "Enables or disables the Bird's-eye View"
 msgstr "បើក​ ឬ​បិទ​​ទិដ្ឋភាព​​ភ្នែក​​បក្សី​"
 
-#: part/dotgraphview.cpp:484
+#: part/dotgraphview.cpp:473
 #, fuzzy, kde-format
 #| msgid "Birds-eye View"
 msgctxt "@title:menu"
 msgid "Bird's-Eye View Position"
 msgstr "ទិដ្ឋភាព​ភ្នែក​បក្សី"
 
-#: part/dotgraphview.cpp:485
+#: part/dotgraphview.cpp:474
 #, kde-format
 msgid "Allows the Bird's-eye View to be setup."
 msgstr "អនុញ្ញាត​ឲ្យ​រៀប​ចំ​ទិដ្ឋភាព​ភ្នែក​បក្សី ។"
 
-#: part/dotgraphview.cpp:487
+#: part/dotgraphview.cpp:476
 #, fuzzy, kde-format
 #| msgid "Top Left"
 msgctxt "@item:inmenu bev position"
 msgid "Top Left"
 msgstr "កំពូល​ខាង​ឆ្វេង​​"
 
-#: part/dotgraphview.cpp:488
+#: part/dotgraphview.cpp:477
 #, kde-format
 msgid "Puts the Bird's-eye View in the top-left corner."
 msgstr "ដាក់​ទិដ្ឋភាព​ភ្នែក​បក្សី​នៅ​ជ្រុង​ឆ្វេង​ផ្នែក​ខាង​លើ ។"
 
-#: part/dotgraphview.cpp:493
+#: part/dotgraphview.cpp:482
 #, fuzzy, kde-format
 #| msgid "Top Right"
 msgctxt "@item:inmenu bev position"
 msgid "Top Right"
 msgstr "កំពូល​ខាង​ស្ដាំ​​"
 
-#: part/dotgraphview.cpp:494
+#: part/dotgraphview.cpp:483
 #, kde-format
 msgid "Puts the Bird's-eye View in the top-right corner."
 msgstr "ដាក់​ទិដ្ឋភាព​ភ្នែក​បក្សី​នៅ​ជ្រុង​ស្ដាំ​ផ្នែក​ខាង​លើ ។"
 
-#: part/dotgraphview.cpp:499
+#: part/dotgraphview.cpp:488
 #, fuzzy, kde-format
 #| msgid "Bottom Left"
 msgctxt "@item:inmenu bev position"
 msgid "Bottom Left"
 msgstr "បាត​​ខាង​ឆ្វេង​​"
 
-#: part/dotgraphview.cpp:500
+#: part/dotgraphview.cpp:489
 #, kde-format
 msgid "Puts the Bird's-eye View in the bottom-left corner."
 msgstr "ដាក់​ទិដ្ឋភាព​ភ្នែក​បក្សី​នៅ​ជ្រុង​ឆ្វេង​ផ្នែក​ខាង​ក្រោម​ ។"
 
-#: part/dotgraphview.cpp:505
+#: part/dotgraphview.cpp:494
 #, fuzzy, kde-format
 #| msgid "Bottom Right"
 msgctxt "@item:inmenu bev position"
 msgid "Bottom Right"
 msgstr "បាត​ខាង​ស្ដាំ​​"
 
-#: part/dotgraphview.cpp:506
+#: part/dotgraphview.cpp:495
 #, kde-format
 msgid "Puts the Bird's-eye View in the bottom-right corner."
 msgstr "ដាក់​ទិដ្ឋភាព​ភ្នែក​បក្សី​នៅ​ជ្រុង​ស្តាំ​ផ្នែក​ខាង​ក្រោម ។"
 
-#: part/dotgraphview.cpp:511
+#: part/dotgraphview.cpp:500
 #, fuzzy, kde-format
 #| msgid "Automatic"
 msgctxt "@item:inmenu bev position"
 msgid "Automatic"
 msgstr "ស្វ័យ​ប្រវត្តិ​"
 
-#: part/dotgraphview.cpp:512
+#: part/dotgraphview.cpp:501
 #, kde-format
 msgid ""
 "Let KGraphViewer automatically choose the position of the Bird's-eye View."
 msgstr "អនុញ្ញាត​ឲ្យ​ KGraphViewer ជ្រើស​ទីតាំង​របស់​ទិដ្ឋភាព​ភ្នែក​បក្សី​ដោយ​ស្វ័យប្រវត្តិ ។"
 
-#: part/dotgraphview.cpp:557
+#: part/dotgraphview.cpp:546
 #, fuzzy, kde-format
 #| msgid "Layout"
 msgctxt "@title:menu"
 msgid "Layout"
 msgstr "ប្លង់​"
 
-#: part/dotgraphview.cpp:560
+#: part/dotgraphview.cpp:549
 #, fuzzy, kde-format
 #| msgid "Specify layout command"
 msgctxt "@action:inmenu"
 msgid "Specify Layout Command…"
 msgstr "បញ្ជាក់​ប្លង់​ពាក្យ​បញ្ជា​"
 
-#: part/dotgraphview.cpp:562
+#: part/dotgraphview.cpp:551
 #, kde-format
 msgid ""
 "Specify yourself the layout command to use. Given a dot file, it should "
@@ -659,36 +638,36 @@ msgstr ""
 "បញ្ជាក់​​​ប្លង់​ពាក្យ​បញ្ជា​​​ត្រូវ​ប្រើ​ដោយ​ខ្លួន​ឯង​ ។​ ឯកសារ dot  ដែល​បាន​ផ្ដល់​​ វា​គួរតែ​បង្កើត​ឯកសារ​ xdot "
 "លើ​ទិន្នន័យ​ស្តង់ដារ​របស់​វា​ ។"
 
-#: part/dotgraphview.cpp:564
+#: part/dotgraphview.cpp:553
 #, fuzzy, kde-format
 #| msgid "Reset layout command to default"
 msgctxt "@action:inmenu"
 msgid "Reset Layout Command to Default"
 msgstr "កំណត់​ប្លង់​​ពាក្យ​បញ្ជា​​ឡើង​វិញ​ជា​លំនាំ​ដើម​​"
 
-#: part/dotgraphview.cpp:566
+#: part/dotgraphview.cpp:555
 #, kde-format
 msgid ""
 "Resets the layout command to use to the default depending on the graph type "
 "(directed or not)."
 msgstr "កំណត់​ប្លង់​​ពាក្យ​បញ្ជា​​ត្រូវ​ប្រើ​ឡើង​វិញ​ជា​លំនាំ​ដើម​​ដោយ​ផ្អែក​លើ​​ប្រភេទ​ក្រាហ្វ​​ (​ផ្ទាល់​ ឬ​មិន​ផ្ទាល់) ។​"
 
-#: part/dotgraphview.cpp:600
+#: part/dotgraphview.cpp:589
 #, kde-format
 msgid "Select file"
 msgstr ""
 
-#: part/dotgraphview.cpp:614
+#: part/dotgraphview.cpp:603
 #, kde-format
 msgid "Graph SVG Generated by KGraphViewer"
 msgstr "ក្រាហ្វ SVG បាន​បង្កើត​ដោយ KGraphViewer"
 
-#: part/dotgraphview.cpp:615
+#: part/dotgraphview.cpp:604
 #, kde-format
 msgid "Graph SVG Generated by KGraphViewer."
 msgstr "ក្រាហ្វ SVG បាន​បង្កើត​ដោយ KGraphViewer."
 
-#: part/dotgraphview.cpp:662
+#: part/dotgraphview.cpp:651
 #, fuzzy, kde-format
 #| msgid ""
 #| "<h1>GraphViz dot format graph visualization</h1><p>If the graph is larger "
@@ -733,29 +712,29 @@ msgstr ""
 "ផ្សេង​ទៀត​ ។​</li><li>សាកល្បង​ <tt>​មើលមុនពេលបោះពុម្ព​</tt> ឬ​រៀប​ចំ​ទំព័រ​ <tt>​</tt> ចុច​ប៊ូតុង​រុក​រក​"
 "ជម្រើស​​បោះពុម្ព​ ។</li></ul>"
 
-#: part/dotgraphview.cpp:817
+#: part/dotgraphview.cpp:806
 #, kde-format
 msgid "no graph loaded"
 msgstr "គ្មាន​ក្រាហ្វ​ដែល​បាន​ផ្ទុក​​ឡើយ​"
 
-#: part/dotgraphview.cpp:933 part/dotgraphview.cpp:954
-#: part/dotgraphview.cpp:1001
+#: part/dotgraphview.cpp:922 part/dotgraphview.cpp:943
+#: part/dotgraphview.cpp:990
 #, fuzzy, kde-format
 #| msgid "graph %1 is getting loaded..."
 msgid "graph %1 is getting loaded…"
 msgstr "ក្រាហ្វ​​ %1 បាន​កំពុង​​ផ្ទុក​...​"
 
-#: part/dotgraphview.cpp:941
+#: part/dotgraphview.cpp:930
 #, kde-format
 msgid "error parsing file %1"
 msgstr "កំហុស​ការ​ញែក​ឯកសារ​ %1​"
 
-#: part/dotgraphview.cpp:1646
+#: part/dotgraphview.cpp:1635
 #, kde-format
 msgid "Reload Confirmation"
 msgstr "ផ្ទុក​ការ​អះអាង​ឡើង​វិញ​"
 
-#: part/dotgraphview.cpp:1646
+#: part/dotgraphview.cpp:1635
 #, kde-format
 msgid ""
 "The file %1 has been modified on disk.\n"
@@ -764,12 +743,12 @@ msgstr ""
 "ឯកសារ​​ %1 ត្រូវ​បាន​កែប្រែ​​​លើ​ថាស​ ។\n"
 "តើ​អ្នក​ចង់​ផ្ទុក​វា​ឡើង​វិញ​ដែរ​ឬទេ​ ?​"
 
-#: part/dotgraphview.cpp:1732
+#: part/dotgraphview.cpp:1721
 #, kde-format
 msgid "Layout Command"
 msgstr "ប្លង់​ពាក្យ​បញ្ជា​"
 
-#: part/dotgraphview.cpp:1733
+#: part/dotgraphview.cpp:1722
 #, kde-format
 msgid ""
 "Specify here the command that will be used to layout the graph.\n"
@@ -778,7 +757,7 @@ msgstr ""
 "បញ្ជាក់​ពាក្យ​បញ្ជា​នៅ​ទី​នេះ​​ដែល​នឹង​ត្រូវ​បាន​ប្រើ​ ទៅកាន់​ប្លង់​ក្រាហ្វ​ ។\n"
 "ពាក្យ​បញ្ជា​ត្រូវ​តែ​​សរសេរ​​លទ្ធផល​របស់​វា​លើ​ stdout ក្នុង​ទ្រង់ទ្រាយ​ xdot ។​​"
 
-#: part/dotgraphview.cpp:2182
+#: part/dotgraphview.cpp:2171
 #, kde-format
 msgid "Failed to open %1"
 msgstr ""
@@ -1061,6 +1040,7 @@ msgstr "ទំព័រ​ %1"
 #: part/simpleprintingpagesetup.cpp:85
 #, fuzzy, kde-format
 #| msgid "Print Preview"
+msgctxt "@action:button Open print preview dialog"
 msgid "Print Preview…"
 msgstr "មើល​មុន​បោះពុម្ព​"
 
@@ -1314,6 +1294,22 @@ msgstr ""
 #, kde-format
 msgid "Reopen previously opened files"
 msgstr "បើក​ឯកសារ​ដែល​បាន​បើក​ពីមុន​ម្ដង​ទៀត"
+
+#, fuzzy
+#~| msgid "Export Graph"
+#~ msgctxt "@title:menu"
+#~ msgid "Export Graph"
+#~ msgstr "នាំ​ក្រាហ្វ​ចេញ​"
+
+#~ msgid "Allows the graph to be exported in another format."
+#~ msgstr "អនុញ្ញាត​ឲ្យ​ក្រាហ្វ​ត្រូវ​បាន​នាំ​ចេញ​ជា​ទ្រង់ទ្រាយ​​ផ្សេង​ទៀត​ ។​"
+
+#~ msgid ""
+#~ "Use the Export Graph menu to export the graph in another format. There is "
+#~ "currently only one export format supported: as a PNG image."
+#~ msgstr ""
+#~ "ប្រើ​ម៉ឺនុយ​ក្រាហ្វ​នាំចេញ​ ដើម្បី​នាំចេញ​ក្រាហ្វជា​​ទ្រង់ទ្រាយ​ផ្សេង​ទៀត​ ។​ បច្ចុប្បន្ន​មាន​ទ្រង់ទ្រាយ​នាំចេញ​តែ​​"
+#~ "មួយ​ប៉ុណ្ណោះ​ដែល​បាន​គាំទ្រ​ ៖ ជា​រូបភាព​ PNG ។"
 
 #~ msgid "Print Preview..."
 #~ msgstr "មើល​មុន​បោះពុម្ព​​..."
