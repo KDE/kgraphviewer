@@ -1,17 +1,17 @@
 # Translation of kgraphviewer.po to Catalan
-# Copyright (C) 2010-2026 This_file_is_part_of_KDE
+# Copyright (C) 2010-2027 This_file_is_part_of_KDE
 # This file is distributed under the license LGPL version 2.1 or
 # version 3 or later versions approved by the membership of KDE e.V.
 #
 # SPDX-FileCopyrightText: 2010 Manuel Tortosa <manutortosa@gmail.com>
-# SPDX-FileCopyrightText: 2010-2012, 2014-2018, 2020-2022, 2024-2026 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2010-2012, 2014-2018, 2020-2022, 2024-2027 Josep M. Ferrer <txemaq@gmail.com>
 # SPDX-FileCopyrightText: 2014, 2017, 2020, 2022 Antoni Bella Pérez <antonibella5@yahoo.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kgraphviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2027-01-01 00:58+0000\n"
-"PO-Revision-Date: 2026-09-06 18:06+0200\n"
+"PO-Revision-Date: 2027-01-01 10:52+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -498,12 +498,10 @@ msgstr ""
 "«dot», introduïu: <tt>dot -Gname=NomGràficaMeva -Txdot </tt>"
 
 #: part/dotgraphview.cpp:452
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "As Image…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Export As Image…"
-msgstr "Com a imatge…"
+msgstr "Exporta com una imatge…"
 
 #: part/dotgraphview.cpp:453
 #, kde-format
@@ -1016,8 +1014,7 @@ msgid "Page %1"
 msgstr "Pàgina %1"
 
 #: part/simpleprintingpagesetup.cpp:85
-#, fuzzy, kde-format
-#| msgid "Print Preview…"
+#, kde-format
 msgctxt "@action:button Open print preview dialog"
 msgid "Print Preview…"
 msgstr "Vista prèvia d'impressió…"

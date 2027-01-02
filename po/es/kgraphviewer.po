@@ -1,9 +1,9 @@
 # Spanish translations for kgraphviewer.po package.
-# Copyright (C) 2009-2025 This file is copyright:
+# Copyright (C) 2009-2027 This file is copyright:
 # This file is distributed under the same license as the kgraphviewer package.
 #
 # SPDX-FileCopyrightText: 2009 Enrique Matias Sanchez <cronopios@gmail.com>
-# SPDX-FileCopyrightText: 2009, 2014, 2017, 2018, 2022, 2024, 2025 Eloy Cuadra <ecuadra@eloihr.net>
+# SPDX-FileCopyrightText: 2009, 2014, 2017-2018, 2022, 2024-2025, 2027 Eloy Cuadra <ecuadra@eloihr.net>
 # SPDX-FileCopyrightText: 2010 Pablo Pita Leira <pablo.pita@gmail.com>
 # SPDX-FileCopyrightText: 2013 Aitor Morant <fromhell091@gmail.com>
 msgid ""
@@ -11,14 +11,14 @@ msgstr ""
 "Project-Id-Version: kgraphviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2027-01-01 00:58+0000\n"
-"PO-Revision-Date: 2025-09-20 16:37+0100\n"
+"PO-Revision-Date: 2027-01-02 00:00+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
 "Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.08.1\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -496,12 +496,10 @@ msgstr ""
 "Gname=NombreDeMiGrafo -Txdot </tt>"
 
 #: part/dotgraphview.cpp:452
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "As Image…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Export As Image…"
-msgstr "Como imagen…"
+msgstr "Exportar como imagen…"
 
 #: part/dotgraphview.cpp:453
 #, kde-format
@@ -1014,8 +1012,7 @@ msgid "Page %1"
 msgstr "Página %1"
 
 #: part/simpleprintingpagesetup.cpp:85
-#, fuzzy, kde-format
-#| msgid "Print Preview…"
+#, kde-format
 msgctxt "@action:button Open print preview dialog"
 msgid "Print Preview…"
 msgstr "Vista previa de la impresión…"
@@ -1263,17 +1260,3 @@ msgstr "&Preguntar"
 #, kde-format
 msgid "Reopen previously opened files"
 msgstr "Volver a abrir los archivos abiertos previamente"
-
-#~ msgctxt "@title:menu"
-#~ msgid "Export Graph"
-#~ msgstr "Exportar grafo"
-
-#~ msgid "Allows the graph to be exported in another format."
-#~ msgstr "Permite exportar el grafo a otro formato."
-
-#~ msgid ""
-#~ "Use the Export Graph menu to export the graph in another format. There is "
-#~ "currently only one export format supported: as a PNG image."
-#~ msgstr ""
-#~ "Use el menú «Exportar grafo» para exportar el grafo a otro formato. En la "
-#~ "actualidad, solo se puede exportar a un formato: como imagen PNG."

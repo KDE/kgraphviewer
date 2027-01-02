@@ -1,26 +1,25 @@
 # Copyright (C) YEAR This_file_is_part_of_KDE
 # This file is distributed under the same license as the PACKAGE package.
-#
 # Translators:
 # Ayhan YALÇINSOY <dellpardus@hotmail.com>, 2008.
 # Engin Çağatay <engincagatay@yahoo.com>, 2006.
 # obsoleteman <tulliana@gmail.com>, 2008-2009,2012.
 # Volkan Gezer <volkangezer@gmail.com>, 2013.
-# SPDX-FileCopyrightText: 2022-2026 Emir SARI <emir_sari@icloud.com>
+# SPDX-FileCopyrightText: 2022-2027 Emir SARI <emir_sari@icloud.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: extragear-graphics-kde4\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2027-01-01 00:58+0000\n"
-"PO-Revision-Date: 2026-12-30 00:14+0300\n"
+"PO-Revision-Date: 2027-01-01 14:02+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
-"Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
+"Language-Team: Turkish <kde-i18n-doc@kde.org>\n"
 "Language: tr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.12.0\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -495,12 +494,10 @@ msgstr ""
 "Gname=BenimGrafAdim -Txdot</tt> yazabilirsiniz."
 
 #: part/dotgraphview.cpp:452
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "As Image…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Export As Image…"
-msgstr "Görsel Olarak…"
+msgstr "Görsel Olarak Dışa Aktar…"
 
 #: part/dotgraphview.cpp:453
 #, kde-format
@@ -521,23 +518,23 @@ msgstr "Şu anda görüntülenen grafikten %​10 uzaklaştır"
 #, kde-format
 msgctxt "@option:check"
 msgid "Enable Bird's-Eye View"
-msgstr "Kuşbakışı görünümü etkinleştir"
+msgstr "Kuş bakışı görünümü etkinleştir"
 
 #: part/dotgraphview.cpp:467
 #, kde-format
 msgid "Enables or disables the Bird's-eye View"
-msgstr "Kuşbakışı görünümü etkinleştirir veya kapatır"
+msgstr "Kuş bakışı görünümü etkinleştirir veya kapatır"
 
 #: part/dotgraphview.cpp:473
 #, kde-format
 msgctxt "@title:menu"
 msgid "Bird's-Eye View Position"
-msgstr "Kuşbakışı Görünüm Konumu"
+msgstr "Kuş Bakışı Görünüm Konumu"
 
 #: part/dotgraphview.cpp:474
 #, kde-format
 msgid "Allows the Bird's-eye View to be setup."
-msgstr "Kuşbakışı görünümün ayarlanabilmesine izin verir."
+msgstr "Kuş bakışı görünümün ayarlanabilmesine izin verir."
 
 #: part/dotgraphview.cpp:476
 #, kde-format
@@ -548,7 +545,7 @@ msgstr "Üst sol"
 #: part/dotgraphview.cpp:477
 #, kde-format
 msgid "Puts the Bird's-eye View in the top-left corner."
-msgstr "Kuşbakışı görünümü sol üst köşeye koyar."
+msgstr "Kuş bakışı görünümü sol üst köşeye koyar."
 
 #: part/dotgraphview.cpp:482
 #, kde-format
@@ -559,7 +556,7 @@ msgstr "Üst sağ"
 #: part/dotgraphview.cpp:483
 #, kde-format
 msgid "Puts the Bird's-eye View in the top-right corner."
-msgstr "Kuşbakışı görünümü sağ üst köşeye koyar."
+msgstr "Kuş bakışı görünümü sağ üst köşeye koyar."
 
 #: part/dotgraphview.cpp:488
 #, kde-format
@@ -570,7 +567,7 @@ msgstr "Alt sol"
 #: part/dotgraphview.cpp:489
 #, kde-format
 msgid "Puts the Bird's-eye View in the bottom-left corner."
-msgstr "Kuşbakışı görünümü sol alt köşeye koyar."
+msgstr "Kuş bakışı görünümü sol alt köşeye koyar."
 
 #: part/dotgraphview.cpp:494
 #, kde-format
@@ -581,7 +578,7 @@ msgstr "Alt sağ"
 #: part/dotgraphview.cpp:495
 #, kde-format
 msgid "Puts the Bird's-eye View in the bottom-right corner."
-msgstr "Kuşbakışı görünümü sağ alt köşeye koyar."
+msgstr "Kuş bakışı görünümü sağ alt köşeye koyar."
 
 #: part/dotgraphview.cpp:500
 #, kde-format
@@ -594,7 +591,7 @@ msgstr "Kendiliğinden"
 msgid ""
 "Let KGraphViewer automatically choose the position of the Bird's-eye View."
 msgstr ""
-"K Grafik Görüntüleyicisi’nin kuşbakışı görünümün konumunu kendiliğinden "
+"K Grafik Görüntüleyicisi’nin kuş bakışı görünümün konumunu kendiliğinden "
 "seçmesine izin verin."
 
 #: part/dotgraphview.cpp:546
@@ -1008,8 +1005,7 @@ msgid "Page %1"
 msgstr "Sayfa %1"
 
 #: part/simpleprintingpagesetup.cpp:85
-#, fuzzy, kde-format
-#| msgid "Print Preview…"
+#, kde-format
 msgctxt "@action:button Open print preview dialog"
 msgid "Print Preview…"
 msgstr "Baskı Ön İzleme…"

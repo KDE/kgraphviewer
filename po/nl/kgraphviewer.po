@@ -3,21 +3,21 @@
 #
 # Jaap Woldringh <jjh.woldringh@planet.nl>, 2006, 2007.
 # Rinse de Vries <rinsedevries@kde.nl>, 2007, 2008, 2009.
-# SPDX-FileCopyrightText: 2009, 2024, 2025 Freek de Kruijf <f.de.kruijf@hetnet.nl>
+# SPDX-FileCopyrightText: 2009, 2024-2025, 2027 Freek de Kruijf <f.de.kruijf@hetnet.nl>
 # Freek de Kruijf <freekdekruijf@kde.nl>, 2009, 2010, 2011, 2014, 2016, 2017, 2018, 2022.
 msgid ""
 msgstr ""
 "Project-Id-Version: kgraphviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2027-01-01 00:58+0000\n"
-"PO-Revision-Date: 2025-06-29 17:31+0200\n"
+"PO-Revision-Date: 2027-01-01 23:19+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
 "Language: nl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: Lokalize 25.04.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 
 #, kde-format
@@ -494,12 +494,10 @@ msgstr ""
 "<tt>dot -Gname=MyGraphName -Txdot </tt>"
 
 #: part/dotgraphview.cpp:452
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "As Image…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Export As Image…"
-msgstr "Als afbeelding…"
+msgstr "Als afbeelding exporteren…"
 
 #: part/dotgraphview.cpp:453
 #, kde-format
@@ -1006,11 +1004,10 @@ msgid "Page %1"
 msgstr "Pagina %1"
 
 #: part/simpleprintingpagesetup.cpp:85
-#, fuzzy, kde-format
-#| msgid "Print Preview…"
+#, kde-format
 msgctxt "@action:button Open print preview dialog"
 msgid "Print Preview…"
-msgstr "Afdrukvoorbeeld…"
+msgstr "Voorbeeld afdrukken…"
 
 #: part/simpleprintingpagesetup.cpp:88
 #, kde-format

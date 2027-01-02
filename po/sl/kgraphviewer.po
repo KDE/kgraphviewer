@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: kgraphviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2027-01-01 00:58+0000\n"
-"PO-Revision-Date: 2025-06-29 07:23+0200\n"
+"PO-Revision-Date: 2027-01-01 09:37+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
 "%100==4 ? 3 : 0);\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -490,12 +490,10 @@ msgstr ""
 "Txdot</tt>"
 
 #: part/dotgraphview.cpp:452
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "As Image…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Export As Image…"
-msgstr "Kot slika…"
+msgstr "Izvozi kot sliko…"
 
 #: part/dotgraphview.cpp:453
 #, kde-format
@@ -1000,8 +998,7 @@ msgid "Page %1"
 msgstr "Stran %1"
 
 #: part/simpleprintingpagesetup.cpp:85
-#, fuzzy, kde-format
-#| msgid "Print Preview…"
+#, kde-format
 msgctxt "@action:button Open print preview dialog"
 msgid "Print Preview…"
 msgstr "Predogled tiskanja…"

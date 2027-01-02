@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: kgraphviewer\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2027-01-01 00:58+0000\n"
-"PO-Revision-Date: 2026-11-11 20:48+0200\n"
+"PO-Revision-Date: 2027-01-01 07:51+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -493,12 +493,10 @@ msgstr ""
 "Txdot </tt>"
 
 #: part/dotgraphview.cpp:452
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu"
-#| msgid "As Image…"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Export As Image…"
-msgstr "Как изображение…"
+msgstr "Экспортировать как изображение…"
 
 #: part/dotgraphview.cpp:453
 #, kde-format
@@ -1008,8 +1006,7 @@ msgid "Page %1"
 msgstr "Страница %1"
 
 #: part/simpleprintingpagesetup.cpp:85
-#, fuzzy, kde-format
-#| msgid "Print Preview…"
+#, kde-format
 msgctxt "@action:button Open print preview dialog"
 msgid "Print Preview…"
 msgstr "Просмотр печати…"

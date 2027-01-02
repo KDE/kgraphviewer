@@ -838,24 +838,12 @@
 
 <varlistentry>
 <term
-><guisubmenu
->Exporta la gràfica</guisubmenu
-></term>
-<listitem
-><para>
-	<variablelist>
-	<varlistentry>
-	<term
 ><guimenuitem
->Com a imatge…</guimenuitem
+>Exporta com una imatge…</guimenuitem
 ></term>
 	<listitem
 ><para
 >Permet exportar tota la gràfica a tots els formats d'imatge admesos.</para
-></listitem>
-	</varlistentry>
-	</variablelist>
-</para
 ></listitem>
 </varlistentry>
 
@@ -1027,10 +1015,8 @@
 ><menuchoice
 ><guimenu
 >Fitxer</guimenu
-><guisubmenu
->Exporta la gràfica</guisubmenu
 ><guimenuitem
->Com a imatge…</guimenuitem
+>Exporta com una imatge…</guimenuitem
 ></menuchoice
 ></term>
 	<listitem

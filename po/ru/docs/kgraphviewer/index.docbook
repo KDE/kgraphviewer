@@ -858,24 +858,12 @@
 
 <varlistentry>
 <term
-><guisubmenu
->Экспорт графа</guisubmenu
-></term>
-<listitem
-><para>
-	<variablelist>
-	<varlistentry>
-	<term
 ><guimenuitem
->Как изображение…</guimenuitem
+>Экспортировать как изображение…</guimenuitem
 ></term>
 	<listitem
 ><para
 >Экспорт всего графа в любой из поддерживаемых форматов изображений.</para
-></listitem>
-	</varlistentry>
-	</variablelist>
-</para
 ></listitem>
 </varlistentry>
 
@@ -1047,10 +1035,8 @@
 ><menuchoice
 ><guimenu
 >Файл</guimenu
-><guisubmenu
->Экспорт графа</guisubmenu
 ><guimenuitem
->Как изображение…</guimenuitem
+>Экспортировать как изображение…</guimenuitem
 ></menuchoice
 ></term>
 	<listitem

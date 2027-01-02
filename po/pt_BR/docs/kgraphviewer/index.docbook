@@ -858,24 +858,12 @@
 
 <varlistentry>
 <term
-><guisubmenu
->Exportar Gráfico</guisubmenu
-></term>
-<listitem
-><para>
-	<variablelist>
-	<varlistentry>
-	<term
 ><guimenuitem
->Como imagem…</guimenuitem
+>Exportar como imagem…</guimenuitem
 ></term>
 	<listitem
 ><para
 >Permite exportar o gráfico completo para todos os formatos de imagem suportados.</para
-></listitem>
-	</varlistentry>
-	</variablelist>
-</para
 ></listitem>
 </varlistentry>
 
@@ -1047,10 +1035,8 @@
 ><menuchoice
 ><guimenu
 >Arquivo</guimenu
-><guisubmenu
->Exportar gráfico</guisubmenu
-> <guimenuitem
->Como imagem…</guimenuitem
+><guimenuitem
+>Exportar como imagem...</guimenuitem
 ></menuchoice
 ></term>
 	<listitem
